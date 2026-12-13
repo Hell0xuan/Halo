@@ -1,0 +1,98 @@
+name: Build Halo IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-halo-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select latest Xcode
+        run: |
+          XCODE_APP=$(ls -d /Applications/Xcode*.app | sort -V | tail -n 1)
+          echo "Using $XCODE_APP"
+          sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          xcodebuild -version
+          swift --version
+
+      - name: Unpack source
+        run: |
+          mkdir -p src
+          unzip -q Halo-source.zip -d src
+          ls src
+
+      - name: Generate app icon
+        working-directory: src
+        run: python3 scripts/make_icon.py
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: src
+        run: xcodegen generate
+
+      - name: Resolve packages
+        working-directory: src
+        run: |
+          xcodebuild -resolvePackageDependencies \
+            -project StoreSwitch.xcodeproj \
+            -scheme StoreSwitch
+
+      - name: Build unsigned archive
+        working-directory: src
+        run: |
+          xcodebuild clean archive \
+            -project StoreSwitch.xcodeproj \
+            -scheme StoreSwitch \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/StoreSwitch.xcarchive \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Package IPA
+        working-directory: src
+        run: |
+          mkdir -p build/Payload
+          cp -r build/StoreSwitch.xcarchive/Products/Applications/StoreSwitch.app build/Payload/
+          cd build
+          zip -qr Halo.ipa Payload
+          ls -lh Halo.ipa
+
+      - name: Verify IPA
+        working-directory: src
+        run: |
+          rm -rf /tmp/ipa-check
+          mkdir -p /tmp/ipa-check
+          unzip -q build/Halo.ipa -d /tmp/ipa-check
+          ls -la /tmp/ipa-check/Payload/StoreSwitch.app/
+          ls /tmp/ipa-check/Payload/StoreSwitch.app/PlugIns/
+          test -f /tmp/ipa-check/Payload/StoreSwitch.app/StoreSwitch
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' /tmp/ipa-check/Payload/StoreSwitch.app/Info.plist
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' /tmp/ipa-check/Payload/StoreSwitch.app/Info.plist
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' /tmp/ipa-check/Payload/StoreSwitch.app/Info.plist
+          /usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' /tmp/ipa-check/Payload/StoreSwitch.app/Info.plist
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Halo-IPA
+          path: src/build/Halo.ipa
+          if-no-files-found: error
+          retention-days: 14
