@@ -1,0 +1,36 @@
+name: Build Keylex IPA
+on:
+  push:
+    branches: [keylex-ios]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: keylex-ios
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore icon
+        run: |
+          base64 -D -i logo.b64 -o Keylex/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+          cp Keylex/Assets.xcassets/AppIcon.appiconset/AppIcon.png Keylex/Assets.xcassets/KeylexLogo.imageset/KeylexLogo.png
+      - name: Install XcodeGen
+        run: brew install xcodegen && xcodegen generate --spec project.yml
+      - name: Build unsigned
+        run: |
+          xcodebuild -project Keylex.xcodeproj -scheme Keylex -configuration Release -sdk iphoneos -destination "generic/platform=iOS" -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM="" clean build
+      - name: Package IPA
+        run: |
+          APP=build/DerivedData/Build/Products/Release-iphoneos/Keylex.app
+          test -f "$APP/words.json"
+          mkdir -p build/Payload && cp -R "$APP" build/Payload/Keylex.app
+          cd build && zip -r -9 Keylex-unsigned.ipa Payload && ls -lh Keylex-unsigned.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Keylex-unsigned-ipa
+          path: keylex-ios/build/Keylex-unsigned.ipa
+          if-no-files-found: error
