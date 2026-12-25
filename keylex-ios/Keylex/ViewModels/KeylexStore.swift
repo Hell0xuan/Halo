@@ -20,17 +20,19 @@ final class KeylexStore: ObservableObject {
 
     init(persistence: PersistenceService = .shared) {
         self.persistence = persistence
-        self.builtInDeck = persistence.loadBuiltInDeck()
-        self.customDecks = persistence.loadCustomDecks()
+        let builtIn = persistence.loadBuiltInDeck()
+        let customs = persistence.loadCustomDecks()
+        self.builtInDeck = builtIn
+        self.customDecks = customs
         self.progressMap = persistence.loadProgress()
         self.sessions = persistence.loadSessions()
         var loadedPrefs = persistence.loadPreferences()
         self.stats = persistence.loadStats()
 
         // Ensure activeDeckID points to a valid deck
-        let availableIDs = Set([builtInDeck.id] + customDecks.map { $0.id })
+        let availableIDs = Set([builtIn.id] + customs.map { $0.id })
         if !availableIDs.contains(loadedPrefs.activeDeckID) {
-            loadedPrefs.activeDeckID = builtInDeck.id
+            loadedPrefs.activeDeckID = builtIn.id
         }
         self.preferences = loadedPrefs
 
