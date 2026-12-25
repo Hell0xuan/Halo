@@ -8,7 +8,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Could you send me the material list for the new project?",
-  "exampleTrans": "你能把新项目的材料清单发给我吗？"
+  "exampleTrans": "你能把新项目的材料清单发给我吗？",
+  "mnemonic": "嘛-'提-瑞-欧"
  },
  {
   "name": "transposition",
@@ -18,7 +19,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "There is a transposition of the cables in this prototype.",
-  "exampleTrans": "这个原型机里的线缆接反了/错位了。"
+  "exampleTrans": "这个原型机里的线缆接反了/错位了。",
+  "mnemonic": "喘斯-坡-'贼-什恩"
  },
  {
   "name": "illustration",
@@ -28,7 +30,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The engineer provided a clear illustration of the workflow.",
-  "exampleTrans": "工程师对工作流程提供了清晰的图解说明。"
+  "exampleTrans": "工程师对工作流程提供了清晰的图解说明。",
+  "mnemonic": "一勒-'斯垂-什恩"
  },
  {
   "name": "effect",
@@ -38,7 +41,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This change will have a positive effect on product reliability.",
-  "exampleTrans": "这个改变将对产品可靠性产生积极的影响。"
+  "exampleTrans": "这个改变将对产品可靠性产生积极的影响。",
+  "mnemonic": "一-'费克特"
  },
  {
   "name": "course",
@@ -48,7 +52,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We encountered some issues during the course of the experiment.",
-  "exampleTrans": "在实验过程中我们遇到了一些问题。"
+  "exampleTrans": "在实验过程中我们遇到了一些问题。",
+  "mnemonic": "阔尔斯"
  },
  {
   "name": "surface",
@@ -60,7 +65,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Make sure the surface of the device is clean before testing.",
-  "exampleTrans": "测试前请确保设备表面清洁。"
+  "exampleTrans": "测试前请确保设备表面清洁。",
+  "mnemonic": "'瑟-费斯"
  },
  {
   "name": "mount",
@@ -71,7 +77,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please mount the sensor onto the fixture securely.",
-  "exampleTrans": "请将传感器牢固地安装在夹具上。"
+  "exampleTrans": "请将传感器牢固地安装在夹具上。",
+  "mnemonic": "芒特"
  },
  {
   "name": "technology",
@@ -81,7 +88,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We are adopting a new technology to improve yield.",
-  "exampleTrans": "我们正在采用一种新技术来提高良率。"
+  "exampleTrans": "我们正在采用一种新技术来提高良率。",
+  "mnemonic": "特克-'闹-勒-吉"
  },
  {
   "name": "outside",
@@ -93,7 +101,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Let's have a quick meeting outside the lab.",
-  "exampleTrans": "我们在实验室外面开个简短的会吧。"
+  "exampleTrans": "我们在实验室外面开个简短的会吧。",
+  "mnemonic": "奥特-'赛德"
  },
  {
   "name": "fabrication",
@@ -103,7 +112,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The fabrication process must follow the approved drawing.",
-  "exampleTrans": "制造过程必须遵循已批准的图纸。"
+  "exampleTrans": "制造过程必须遵循已批准的图纸。",
+  "mnemonic": "法布瑞-'开-什恩"
  },
  {
   "name": "printed",
@@ -113,7 +123,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "I have already signed the printed document.",
-  "exampleTrans": "我已经在这份打印出的文件上签字了。"
+  "exampleTrans": "我已经在这份打印出的文件上签字了。",
+  "mnemonic": "'普润-提德"
  },
  {
   "name": "circuit",
@@ -123,7 +134,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need to redesign the power circuit to prevent shorting.",
-  "exampleTrans": "我们需要重新设计电源电路以防止短路。"
+  "exampleTrans": "我们需要重新设计电源电路以防止短路。",
+  "mnemonic": "'瑟-克特"
  },
  {
   "name": "board",
@@ -134,7 +146,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The control board of this machine needs to be replaced.",
-  "exampleTrans": "这台机器的控制板需要更换。"
+  "exampleTrans": "这台机器的控制板需要更换。",
+  "mnemonic": "博尔德"
  },
  {
   "name": "eighty",
@@ -144,7 +157,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Around eighty percent of the testing is already completed.",
-  "exampleTrans": "大约百分之八十的测试已经完成了。"
+  "exampleTrans": "大约百分之八十的测试已经完成了。",
+  "mnemonic": "'诶-提"
  },
  {
   "name": "process",
@@ -155,7 +169,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The new assembly process is much faster and more stable.",
-  "exampleTrans": "新的组装流程更快也更稳定。"
+  "exampleTrans": "新的组装流程更快也更稳定。",
+  "mnemonic": "'普-绕-塞斯"
  },
  {
   "name": "component",
@@ -166,7 +181,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This key component is currently out of stock.",
-  "exampleTrans": "这个关键零部件目前缺货。"
+  "exampleTrans": "这个关键零部件目前缺货。",
+  "mnemonic": "肯-'坡-嫩特"
  },
  {
   "name": "yield",
@@ -177,7 +193,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Our main focus this week is to improve the production yield.",
-  "exampleTrans": "本周我们的主要工作是提高生产良率。"
+  "exampleTrans": "本周我们的主要工作是提高生产良率。",
+  "mnemonic": "耶尔德"
  },
  {
   "name": "defect",
@@ -187,7 +204,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The QA team found a major defect in the latest batch.",
-  "exampleTrans": "质检团队在最新一批产品中发现了一个重大缺陷。"
+  "exampleTrans": "质检团队在最新一批产品中发现了一个重大缺陷。",
+  "mnemonic": "'迪-费克特"
  },
  {
   "name": "executive",
@@ -198,7 +216,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The executive team will visit the factory tomorrow.",
-  "exampleTrans": "高管团队明天将来工厂参观。"
+  "exampleTrans": "高管团队明天将来工厂参观。",
+  "mnemonic": "一格-'贼-克尤-提夫"
  },
  {
   "name": "project",
@@ -209,7 +228,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This project requires close coordination between engineering and production.",
-  "exampleTrans": "这个项目需要工程部门与生产部门密切协作。"
+  "exampleTrans": "这个项目需要工程部门与生产部门密切协作。",
+  "mnemonic": "'普-绕-杰克特"
  },
  {
   "name": "primary",
@@ -219,7 +239,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Our primary goal is to resolve this issue by Friday.",
-  "exampleTrans": "我们的主要目标是在周五前解决这个问题。"
+  "exampleTrans": "我们的主要目标是在周五前解决这个问题。",
+  "mnemonic": "'普-赖-梅-瑞"
  },
  {
   "name": "analyze",
@@ -229,7 +250,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Let's analyze the test data to find the root cause.",
-  "exampleTrans": "让我们分析一下测试数据来寻找根本原因。"
+  "exampleTrans": "让我们分析一下测试数据来寻找根本原因。",
+  "mnemonic": "'安-讷-赖兹"
  },
  {
   "name": "solder",
@@ -240,7 +262,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Make sure to solder these wires carefully.",
-  "exampleTrans": "请务必小心地焊接这些导线。"
+  "exampleTrans": "请务必小心地焊接这些导线。",
+  "mnemonic": "'萨-德尔"
  },
  {
   "name": "laser",
@@ -250,7 +273,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We use laser marking to track the products.",
-  "exampleTrans": "我们使用激光打标来追踪产品。"
+  "exampleTrans": "我们使用激光打标来追踪产品。",
+  "mnemonic": "'雷-泽尔"
  },
  {
   "name": "reporter",
@@ -260,7 +284,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The reporter asked a few questions about our new product.",
-  "exampleTrans": "记者问了一些关于我们新产品的问题。"
+  "exampleTrans": "记者问了一些关于我们新产品的问题。",
+  "mnemonic": "瑞-'坡尔-特尔"
  },
  {
   "name": "installation",
@@ -270,7 +295,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the installation before powering on the equipment.",
-  "exampleTrans": "设备通电前请检查安装情况。"
+  "exampleTrans": "设备通电前请检查安装情况。",
+  "mnemonic": "因斯特-'雷-什恩"
  },
  {
   "name": "instruction",
@@ -280,7 +306,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Follow the work instruction before starting the assembly.",
-  "exampleTrans": "开始装配前请遵循作业指导书。"
+  "exampleTrans": "开始装配前请遵循作业指导书。",
+  "mnemonic": "因-'斯抓克-什恩"
  },
  {
   "name": "classification",
@@ -290,7 +317,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The defect classification is defined in the inspection standard.",
-  "exampleTrans": "缺陷分类在检验标准中有明确规定。"
+  "exampleTrans": "缺陷分类在检验标准中有明确规定。",
+  "mnemonic": "克拉西菲-'开-什恩"
  },
  {
   "name": "description",
@@ -300,7 +328,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please provide a detailed description of the issue.",
-  "exampleTrans": "请提供该问题的详细描述。"
+  "exampleTrans": "请提供该问题的详细描述。",
+  "mnemonic": "迪-'斯克瑞普-什恩"
  },
  {
   "name": "operation",
@@ -310,7 +339,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Stop the operation if an abnormal condition is detected.",
-  "exampleTrans": "如果检测到异常情况，请停止操作。"
+  "exampleTrans": "如果检测到异常情况，请停止操作。",
+  "mnemonic": "阿坡-'瑞-什恩"
  },
  {
   "name": "laboratory",
@@ -320,7 +350,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The samples were sent to the laboratory for analysis.",
-  "exampleTrans": "样品已送往实验室进行分析。"
+  "exampleTrans": "样品已送往实验室进行分析。",
+  "mnemonic": "'拉布-瑞-拓-瑞"
  },
  {
   "name": "relevant",
@@ -330,7 +361,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please attach all relevant documents to the report.",
-  "exampleTrans": "请将所有相关文件附在报告中。"
+  "exampleTrans": "请将所有相关文件附在报告中。",
+  "mnemonic": "'瑞-勒-文特"
  },
  {
   "name": "documents",
@@ -340,7 +372,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "All quality documents must be reviewed before release.",
-  "exampleTrans": "所有质量文件在发布前都必须经过审核。"
+  "exampleTrans": "所有质量文件在发布前都必须经过审核。",
+  "mnemonic": "'达-克尤-门茨"
  },
  {
   "name": "available",
@@ -350,7 +383,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The latest drawing is available in the shared folder.",
-  "exampleTrans": "最新版图纸可在共享文件夹中获取。"
+  "exampleTrans": "最新版图纸可在共享文件夹中获取。",
+  "mnemonic": "额-'维-勒-布"
  },
  {
   "name": "scope",
@@ -360,7 +394,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This inspection is outside the scope of the current procedure.",
-  "exampleTrans": "这项检验超出了当前程序的适用范围。"
+  "exampleTrans": "这项检验超出了当前程序的适用范围。",
+  "mnemonic": "斯阔普"
  },
  {
   "name": "delivery",
@@ -370,7 +405,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The supplier confirmed the delivery date this morning.",
-  "exampleTrans": "供应商今天上午确认了交付日期。"
+  "exampleTrans": "供应商今天上午确认了交付日期。",
+  "mnemonic": "迪-'利-沃-瑞"
  },
  {
   "name": "buffer",
@@ -381,7 +417,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Keep a small buffer of critical components in stock.",
-  "exampleTrans": "关键元件应保留少量缓冲库存。"
+  "exampleTrans": "关键元件应保留少量缓冲库存。",
+  "mnemonic": "'巴-佛尔"
  },
  {
   "name": "cosmetic",
@@ -392,7 +429,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This scratch is considered a cosmetic defect.",
-  "exampleTrans": "这道划痕被判定为外观缺陷。"
+  "exampleTrans": "这道划痕被判定为外观缺陷。",
+  "mnemonic": "考兹-'梅-提克"
  },
  {
   "name": "inspection",
@@ -402,7 +440,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The final inspection must be completed before shipment.",
-  "exampleTrans": "出货前必须完成最终检验。"
+  "exampleTrans": "出货前必须完成最终检验。",
+  "mnemonic": "因-'斯派克-什恩"
  },
  {
   "name": "cable",
@@ -412,7 +451,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the cable routing before closing the enclosure.",
-  "exampleTrans": "关闭外壳前请检查线缆走向。"
+  "exampleTrans": "关闭外壳前请检查线缆走向。",
+  "mnemonic": "'开-布"
  },
  {
   "name": "connectors",
@@ -422,7 +462,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Make sure all connectors are fully seated.",
-  "exampleTrans": "请确保所有连接器都已完全插到位。"
+  "exampleTrans": "请确保所有连接器都已完全插到位。",
+  "mnemonic": "肯-'耐克-特尔兹"
  },
  {
   "name": "illustrated",
@@ -432,7 +473,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The illustrated guide shows the correct assembly sequence.",
-  "exampleTrans": "图示指南展示了正确的装配顺序。"
+  "exampleTrans": "图示指南展示了正确的装配顺序。",
+  "mnemonic": "'一-勒-斯垂-提德"
  },
  {
   "name": "revision",
@@ -442,7 +484,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please confirm that you are using the latest revision of the drawing.",
-  "exampleTrans": "请确认你使用的是图纸的最新版本。"
+  "exampleTrans": "请确认你使用的是图纸的最新版本。",
+  "mnemonic": "瑞-'维-珍"
  },
  {
   "name": "manufacturer",
@@ -452,7 +495,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The manufacturer provided an updated specification.",
-  "exampleTrans": "制造商提供了更新后的规格文件。"
+  "exampleTrans": "制造商提供了更新后的规格文件。",
+  "mnemonic": "曼尤-'法克-彻-瑞尔"
  },
  {
   "name": "existing",
@@ -462,7 +506,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The new fixture can be used with the existing process.",
-  "exampleTrans": "新夹具可以与现有工艺配合使用。"
+  "exampleTrans": "新夹具可以与现有工艺配合使用。",
+  "mnemonic": "一格-'贼-斯汀"
  },
  {
   "name": "additional",
@@ -472,7 +517,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Additional testing is required before release.",
-  "exampleTrans": "发布前还需要进行额外测试。"
+  "exampleTrans": "发布前还需要进行额外测试。",
+  "mnemonic": "额-'迪-什-诺"
  },
  {
   "name": "separate",
@@ -483,7 +529,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Store rejected parts in a separate area.",
-  "exampleTrans": "请将不合格品存放在单独区域。"
+  "exampleTrans": "请将不合格品存放在单独区域。",
+  "mnemonic": "'赛-坡-瑞特"
  },
  {
   "name": "distance",
@@ -494,7 +541,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Measure the distance between the two mounting holes.",
-  "exampleTrans": "测量两个安装孔之间的距离。"
+  "exampleTrans": "测量两个安装孔之间的距离。",
+  "mnemonic": "'迪-斯腾斯"
  },
  {
   "name": "focus",
@@ -505,7 +553,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Our main focus is to reduce process variation.",
-  "exampleTrans": "我们的重点是减少制程波动。"
+  "exampleTrans": "我们的重点是减少制程波动。",
+  "mnemonic": "'佛-克斯"
  },
  {
   "name": "serial",
@@ -516,7 +565,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Record the serial number before shipment.",
-  "exampleTrans": "出货前请记录序列号。"
+  "exampleTrans": "出货前请记录序列号。",
+  "mnemonic": "'西-瑞-欧"
  },
  {
   "name": "barcode",
@@ -526,7 +576,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Scan the barcode to retrieve the product information.",
-  "exampleTrans": "扫描条形码以获取产品信息。"
+  "exampleTrans": "扫描条形码以获取产品信息。",
+  "mnemonic": "'巴尔-阔德"
  },
  {
   "name": "specifications",
@@ -536,7 +587,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The dimensions must meet the customer specifications.",
-  "exampleTrans": "尺寸必须符合客户规格要求。"
+  "exampleTrans": "尺寸必须符合客户规格要求。",
+  "mnemonic": "斯派西菲-'开-什恩兹"
  },
  {
   "name": "character",
@@ -546,7 +598,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The barcode contains twelve characters.",
-  "exampleTrans": "这个条形码包含十二个字符。"
+  "exampleTrans": "这个条形码包含十二个字符。",
+  "mnemonic": "'凯-瑞克-特尔"
  },
  {
   "name": "supplier",
@@ -556,7 +609,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The supplier must submit the inspection report with the shipment.",
-  "exampleTrans": "供应商必须随货提交检验报告。"
+  "exampleTrans": "供应商必须随货提交检验报告。",
+  "mnemonic": "瑟-'普-赖-尔"
  },
  {
   "name": "industrial",
@@ -566,7 +620,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This equipment is designed for industrial use.",
-  "exampleTrans": "该设备为工业用途设计。"
+  "exampleTrans": "该设备为工业用途设计。",
+  "mnemonic": "因-'达-斯吹-欧"
  },
  {
   "name": "metrology",
@@ -576,7 +631,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The gauge was sent to the metrology lab for calibration.",
-  "exampleTrans": "量具已送到计量实验室进行校准。"
+  "exampleTrans": "量具已送到计量实验室进行校准。",
+  "mnemonic": "么-'抓-勒-吉"
  },
  {
   "name": "wire",
@@ -587,7 +643,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check each wire for damage before crimping.",
-  "exampleTrans": "压接前检查每根导线是否有损伤。"
+  "exampleTrans": "压接前检查每根导线是否有损伤。",
+  "mnemonic": "歪-尔"
  },
  {
   "name": "dimension",
@@ -597,7 +654,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This dimension is critical to the fit of the assembly.",
-  "exampleTrans": "这个尺寸对组件的装配配合非常关键。"
+  "exampleTrans": "这个尺寸对组件的装配配合非常关键。",
+  "mnemonic": "迪-'门-什恩"
  },
  {
   "name": "according",
@@ -607,7 +665,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The product was inspected according to the approved procedure.",
-  "exampleTrans": "该产品按照已批准的程序进行了检验。"
+  "exampleTrans": "该产品按照已批准的程序进行了检验。",
+  "mnemonic": "额-'阔尔-丁"
  },
  {
   "name": "further",
@@ -618,7 +677,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Further analysis is needed to determine the root cause.",
-  "exampleTrans": "还需要进一步分析以确定根本原因。"
+  "exampleTrans": "还需要进一步分析以确定根本原因。",
+  "mnemonic": "'佛尔-泽尔"
  },
  {
   "name": "document",
@@ -629,7 +689,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Document every change made to the process.",
-  "exampleTrans": "记录对工艺所做的每一项更改。"
+  "exampleTrans": "记录对工艺所做的每一项更改。",
+  "mnemonic": "'达-克尤-门特"
  },
  {
   "name": "assessment",
@@ -639,7 +700,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "A risk assessment is required before the process change.",
-  "exampleTrans": "工艺变更前需要进行风险评估。"
+  "exampleTrans": "工艺变更前需要进行风险评估。",
+  "mnemonic": "额-'赛-斯门特"
  },
  {
   "name": "guideline",
@@ -649,7 +711,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Use this guideline when reviewing cosmetic defects.",
-  "exampleTrans": "审核外观缺陷时请参考本指南。"
+  "exampleTrans": "审核外观缺陷时请参考本指南。",
+  "mnemonic": "'盖德-赖恩"
  },
  {
   "name": "expectation",
@@ -659,7 +722,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The test result did not meet our expectation.",
-  "exampleTrans": "测试结果没有达到我们的预期。"
+  "exampleTrans": "测试结果没有达到我们的预期。",
+  "mnemonic": "埃克斯派克-'贴-什恩"
  },
  {
   "name": "structure",
@@ -670,7 +734,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The report structure should be clear and consistent.",
-  "exampleTrans": "报告结构应当清晰且一致。"
+  "exampleTrans": "报告结构应当清晰且一致。",
+  "mnemonic": "'斯抓克-彻尔"
  },
  {
   "name": "necessary",
@@ -680,7 +745,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Replace the component only when necessary.",
-  "exampleTrans": "仅在必要时更换该元件。"
+  "exampleTrans": "仅在必要时更换该元件。",
+  "mnemonic": "'耐-瑟-塞-瑞"
  },
  {
   "name": "coverage",
@@ -690,7 +756,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The inspection coverage was increased for the critical area.",
-  "exampleTrans": "关键区域的检验覆盖率已提高。"
+  "exampleTrans": "关键区域的检验覆盖率已提高。",
+  "mnemonic": "'卡-沃-瑞吉"
  },
  {
   "name": "parameter",
@@ -700,7 +767,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Do not change this parameter without approval.",
-  "exampleTrans": "未经批准不要更改此参数。"
+  "exampleTrans": "未经批准不要更改此参数。",
+  "mnemonic": "坡-'拉-米-特尔"
  },
  {
   "name": "assembly",
@@ -710,7 +778,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The assembly must pass the functional test.",
-  "exampleTrans": "该组件必须通过功能测试。"
+  "exampleTrans": "该组件必须通过功能测试。",
+  "mnemonic": "额-'森-布利"
  },
  {
   "name": "consigned",
@@ -720,7 +789,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Consigned material must be stored separately from company-owned stock.",
-  "exampleTrans": "寄售物料必须与公司自有库存分开存放。"
+  "exampleTrans": "寄售物料必须与公司自有库存分开存放。",
+  "mnemonic": "肯-'赛恩德"
  },
  {
   "name": "indirect",
@@ -730,7 +800,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The process change may have an indirect effect on yield.",
-  "exampleTrans": "该工艺变更可能会间接影响良率。"
+  "exampleTrans": "该工艺变更可能会间接影响良率。",
+  "mnemonic": "因德-'瑞克特"
  },
  {
   "name": "equipment",
@@ -740,7 +811,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The equipment must be calibrated before use.",
-  "exampleTrans": "设备使用前必须完成校准。"
+  "exampleTrans": "设备使用前必须完成校准。",
+  "mnemonic": "一-'夸-普门特"
  },
  {
   "name": "flowchart",
@@ -750,7 +822,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The flowchart shows each step of the manufacturing process.",
-  "exampleTrans": "该流程图展示了制造过程的每个步骤。"
+  "exampleTrans": "该流程图展示了制造过程的每个步骤。",
+  "mnemonic": "'佛-漏-恰尔特"
  },
  {
   "name": "summary",
@@ -761,7 +834,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please add a short summary at the end of the report.",
-  "exampleTrans": "请在报告末尾添加简短总结。"
+  "exampleTrans": "请在报告末尾添加简短总结。",
+  "mnemonic": "'萨-么-瑞"
  },
  {
   "name": "manufacturing",
@@ -772,7 +846,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The manufacturing process was updated last week.",
-  "exampleTrans": "制造工艺已于上周更新。"
+  "exampleTrans": "制造工艺已于上周更新。",
+  "mnemonic": "曼尤-'法克-彻-瑞恩"
  },
  {
   "name": "overview",
@@ -782,7 +857,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This section provides an overview of the inspection process.",
-  "exampleTrans": "本节概述了检验流程。"
+  "exampleTrans": "本节概述了检验流程。",
+  "mnemonic": "'欧-沃尔-维尤"
  },
  {
   "name": "conclusion",
@@ -792,7 +868,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The conclusion should be supported by the test data.",
-  "exampleTrans": "结论应由测试数据支持。"
+  "exampleTrans": "结论应由测试数据支持。",
+  "mnemonic": "肯-'克-鲁-珍"
  },
  {
   "name": "attachment",
@@ -802,7 +879,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "See the attachment for the detailed inspection results.",
-  "exampleTrans": "详细检验结果请参见附件。"
+  "exampleTrans": "详细检验结果请参见附件。",
+  "mnemonic": "额-'泰-彻门特"
  },
  {
   "name": "mass",
@@ -813,7 +891,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The mass of the component is measured in grams.",
-  "exampleTrans": "该元件的质量以克为单位测量。"
+  "exampleTrans": "该元件的质量以克为单位测量。",
+  "mnemonic": "麦斯"
  },
  {
   "name": "production",
@@ -823,7 +902,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Production will resume after the issue is resolved.",
-  "exampleTrans": "问题解决后将恢复生产。"
+  "exampleTrans": "问题解决后将恢复生产。",
+  "mnemonic": "坡-'达克-什恩"
  },
  {
   "name": "employee",
@@ -833,7 +913,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Every employee must follow the safety procedure.",
-  "exampleTrans": "每位员工都必须遵守安全程序。"
+  "exampleTrans": "每位员工都必须遵守安全程序。",
+  "mnemonic": "因-'普-洛-伊"
  },
  {
   "name": "confirms",
@@ -843,7 +924,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The test report confirms that the issue has been resolved.",
-  "exampleTrans": "测试报告确认该问题已经解决。"
+  "exampleTrans": "测试报告确认该问题已经解决。",
+  "mnemonic": "肯-'佛尔-姆兹"
  },
  {
   "name": "implement",
@@ -854,7 +936,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We will implement the corrective action next week.",
-  "exampleTrans": "我们将在下周实施纠正措施。"
+  "exampleTrans": "我们将在下周实施纠正措施。",
+  "mnemonic": "'因-普利-门特"
  },
  {
   "name": "verify",
@@ -864,7 +947,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Verify the measurement before recording the result.",
-  "exampleTrans": "记录结果前请核实测量值。"
+  "exampleTrans": "记录结果前请核实测量值。",
+  "mnemonic": "'维-瑞-发"
  },
  {
   "name": "effectiveness",
@@ -874,7 +958,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need to verify the effectiveness of the corrective action.",
-  "exampleTrans": "我们需要验证纠正措施的有效性。"
+  "exampleTrans": "我们需要验证纠正措施的有效性。",
+  "mnemonic": "一-'费克-提夫-尼斯"
  },
  {
   "name": "procedure",
@@ -884,7 +969,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Follow the approved procedure during the inspection.",
-  "exampleTrans": "检验过程中请遵循已批准的程序。"
+  "exampleTrans": "检验过程中请遵循已批准的程序。",
+  "mnemonic": "坡-'西-杰尔"
  },
  {
   "name": "approved",
@@ -894,7 +980,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The new procedure has been approved by the quality manager.",
-  "exampleTrans": "新程序已获得质量经理的批准。"
+  "exampleTrans": "新程序已获得质量经理的批准。",
+  "mnemonic": "额-'普-鲁夫德"
  },
  {
   "name": "employees",
@@ -904,7 +991,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "All employees must wear ESD wrist straps in the workshop.",
-  "exampleTrans": "所有员工在车间内都必须佩戴防静电手环。"
+  "exampleTrans": "所有员工在车间内都必须佩戴防静电手环。",
+  "mnemonic": "因-'普-洛-伊兹"
  },
  {
   "name": "aerospace",
@@ -915,7 +1003,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This product is used in aerospace applications with strict quality requirements.",
-  "exampleTrans": "该产品用于航空航天领域，质量要求非常严格。"
+  "exampleTrans": "该产品用于航空航天领域，质量要求非常严格。",
+  "mnemonic": "'艾-柔-斯派斯"
  },
  {
   "name": "review",
@@ -926,7 +1015,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please review the drawing carefully before starting production.",
-  "exampleTrans": "开始生产前请仔细审查图纸。"
+  "exampleTrans": "开始生产前请仔细审查图纸。",
+  "mnemonic": "瑞-'维尤"
  },
  {
   "name": "traceability",
@@ -936,7 +1026,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Good traceability helps us find the root cause when a defect occurs.",
-  "exampleTrans": "良好的可追溯性有助于我们在出现缺陷时找到根本原因。"
+  "exampleTrans": "良好的可追溯性有助于我们在出现缺陷时找到根本原因。",
+  "mnemonic": "垂瑟-'比-勒-提"
  },
  {
   "name": "produced",
@@ -946,7 +1037,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The factory produced five hundred boards yesterday.",
-  "exampleTrans": "工厂昨天生产了五百块板。"
+  "exampleTrans": "工厂昨天生产了五百块板。",
+  "mnemonic": "坡-'杜-斯特"
  },
  {
   "name": "calibration",
@@ -956,7 +1048,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Regular calibration ensures the accuracy of the equipment.",
-  "exampleTrans": "定期校准可确保设备的准确性。"
+  "exampleTrans": "定期校准可确保设备的准确性。",
+  "mnemonic": "凯利-'布瑞-什恩"
  },
  {
   "name": "tolerance",
@@ -966,7 +1059,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The part was rejected because it exceeded the mechanical tolerance.",
-  "exampleTrans": "该零件因超出机械公差而被拒收。"
+  "exampleTrans": "该零件因超出机械公差而被拒收。",
+  "mnemonic": "'拓-勒-润斯"
  },
  {
   "name": "compliant",
@@ -976,7 +1070,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "All products must be strictly compliant with safety standards.",
-  "exampleTrans": "所有产品必须严格符合安全标准。"
+  "exampleTrans": "所有产品必须严格符合安全标准。",
+  "mnemonic": "肯-'普-赖-恩特"
  },
  {
   "name": "validate",
@@ -986,7 +1081,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need to validate the test results before mass production.",
-  "exampleTrans": "我们需要在量产前验证测试结果。"
+  "exampleTrans": "我们需要在量产前验证测试结果。",
+  "mnemonic": "'瓦-利-贴特"
  },
  {
   "name": "prototype",
@@ -997,7 +1093,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The first prototype failed the thermal cycle test.",
-  "exampleTrans": "第一个原型机未能通过热循环测试。"
+  "exampleTrans": "第一个原型机未能通过热循环测试。",
+  "mnemonic": "'普-柔-特-泰普"
  },
  {
   "name": "schematic",
@@ -1008,7 +1105,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please review the circuit schematic before routing the PCB.",
-  "exampleTrans": "在进行PCB走线前，请复查电路原理图。"
+  "exampleTrans": "在进行PCB走线前，请复查电路原理图。",
+  "mnemonic": "斯基-'麦-提克"
  },
  {
   "name": "clearance",
@@ -1018,7 +1116,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Ensure there is enough clearance between the components.",
-  "exampleTrans": "确保元件之间有足够的间隙。"
+  "exampleTrans": "确保元件之间有足够的间隙。",
+  "mnemonic": "'克-利-润斯"
  },
  {
   "name": "inventory",
@@ -1029,7 +1128,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We do a physical inventory check at the end of each month.",
-  "exampleTrans": "我们每个月底都会进行实地库存盘点。"
+  "exampleTrans": "我们每个月底都会进行实地库存盘点。",
+  "mnemonic": "'因-文-拓-瑞"
  },
  {
   "name": "shortage",
@@ -1039,7 +1139,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The chip shortage has delayed our project schedule.",
-  "exampleTrans": "芯片短缺拖延了我们的项目进度。"
+  "exampleTrans": "芯片短缺拖延了我们的项目进度。",
+  "mnemonic": "'肖尔-提吉"
  },
  {
   "name": "compliance",
@@ -1049,7 +1150,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The factory was audited for environmental compliance.",
-  "exampleTrans": "该工厂接受了环保合规性审计。"
+  "exampleTrans": "该工厂接受了环保合规性审计。",
+  "mnemonic": "肯-'普-赖-恩斯"
  },
  {
   "name": "deviation",
@@ -1059,7 +1161,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Any deviation from the standard process must be reported.",
-  "exampleTrans": "任何偏离标准流程的情况都必须报告。"
+  "exampleTrans": "任何偏离标准流程的情况都必须报告。",
+  "mnemonic": "迪维-'诶-什恩"
  },
  {
   "name": "warranty",
@@ -1069,7 +1172,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The new equipment comes with a two-year warranty.",
-  "exampleTrans": "新设备附带两年的保修期。"
+  "exampleTrans": "新设备附带两年的保修期。",
+  "mnemonic": "'沃-润-提"
  },
  {
   "name": "implementation",
@@ -1079,7 +1183,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The implementation of the new policy will start next week.",
-  "exampleTrans": "新政策的实施将从下周开始。"
+  "exampleTrans": "新政策的实施将从下周开始。",
+  "mnemonic": "因普利门-'贴-什恩"
  },
  {
   "name": "optimization",
@@ -1089,7 +1194,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Process optimization has significantly increased our yield.",
-  "exampleTrans": "流程优化显著提高了我们的良率。"
+  "exampleTrans": "流程优化显著提高了我们的良率。",
+  "mnemonic": "阿普提么-'贼-什恩"
  },
  {
   "name": "algorithm",
@@ -1099,7 +1205,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The inspection machine uses a complex algorithm to detect flaws.",
-  "exampleTrans": "检测机使用复杂的算法来发现瑕疵。"
+  "exampleTrans": "检测机使用复杂的算法来发现瑕疵。",
+  "mnemonic": "'阿尔-格-瑞-泽姆"
  },
  {
   "name": "baseline",
@@ -1110,7 +1217,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We use the previous quarter's data as a baseline.",
-  "exampleTrans": "我们使用上一季度的数据作为基准。"
+  "exampleTrans": "我们使用上一季度的数据作为基准。",
+  "mnemonic": "'贝斯-赖恩"
  },
  {
   "name": "benchmark",
@@ -1121,7 +1229,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This product sets a new benchmark for industry quality.",
-  "exampleTrans": "该产品为行业质量树立了新基准。"
+  "exampleTrans": "该产品为行业质量树立了新基准。",
+  "mnemonic": "'本-奇-马尔克"
  },
  {
   "name": "logistics",
@@ -1131,7 +1240,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The logistics team is tracking the delayed shipment.",
-  "exampleTrans": "物流团队正在追踪延迟的货物。"
+  "exampleTrans": "物流团队正在追踪延迟的货物。",
+  "mnemonic": "勒-'吉-斯提克斯"
  },
  {
   "name": "procurement",
@@ -1141,7 +1251,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The procurement department is negotiating with new suppliers.",
-  "exampleTrans": "采购部正在与新供应商谈判。"
+  "exampleTrans": "采购部正在与新供应商谈判。",
+  "mnemonic": "坡-'克尤尔-门特"
  },
  {
   "name": "packaging",
@@ -1151,7 +1262,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "ESD packaging is required for all electronic components.",
-  "exampleTrans": "所有电子元件都必须使用防静电包装。"
+  "exampleTrans": "所有电子元件都必须使用防静电包装。",
+  "mnemonic": "'帕-克-金"
  },
  {
   "name": "terminal",
@@ -1162,7 +1274,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please check if the wire is securely crimped to the terminal.",
-  "exampleTrans": "请检查导线是否牢固压接在端子上。"
+  "exampleTrans": "请检查导线是否牢固压接在端子上。",
+  "mnemonic": "'特尔-米-诺"
  },
  {
   "name": "resistance",
@@ -1172,7 +1285,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Measure the resistance to ensure it is within specification.",
-  "exampleTrans": "测量电阻以确保其在规格范围内。"
+  "exampleTrans": "测量电阻以确保其在规格范围内。",
+  "mnemonic": "瑞-'贼-斯腾斯"
  },
  {
   "name": "voltage",
@@ -1182,7 +1296,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The operating voltage of this board is 5 volts.",
-  "exampleTrans": "这块板的工作电压是5伏特。"
+  "exampleTrans": "这块板的工作电压是5伏特。",
+  "mnemonic": "'沃尔-提吉"
  },
  {
   "name": "frequency",
@@ -1192,7 +1307,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The testing frequency has been increased to once per hour.",
-  "exampleTrans": "测试频率已增加到每小时一次。"
+  "exampleTrans": "测试频率已增加到每小时一次。",
+  "mnemonic": "'弗-瑞-夸恩-西"
  },
  {
   "name": "static",
@@ -1203,7 +1319,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Static electricity can damage sensitive electronic parts.",
-  "exampleTrans": "静电会损坏敏感的电子零件。"
+  "exampleTrans": "静电会损坏敏感的电子零件。",
+  "mnemonic": "'斯-泰-提克"
  },
  {
   "name": "shielding",
@@ -1213,7 +1330,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The EMI shielding prevents interference from other devices.",
-  "exampleTrans": "电磁干扰屏蔽可防止其他设备的干扰。"
+  "exampleTrans": "电磁干扰屏蔽可防止其他设备的干扰。",
+  "mnemonic": "'希尔-丁"
  },
  {
   "name": "ground",
@@ -1224,7 +1342,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Make sure the equipment has a solid ground connection.",
-  "exampleTrans": "确保设备有良好的接地连接。"
+  "exampleTrans": "确保设备有良好的接地连接。",
+  "mnemonic": "格-朗德"
  },
  {
   "name": "debug",
@@ -1234,7 +1353,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The software engineer is trying to debug the control program.",
-  "exampleTrans": "软件工程师正在努力调试控制程序。"
+  "exampleTrans": "软件工程师正在努力调试控制程序。",
+  "mnemonic": "迪-'巴格"
  },
  {
   "name": "integration",
@@ -1244,7 +1364,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "System integration is the most challenging phase of the project.",
-  "exampleTrans": "系统集成是项目中最具挑战性的阶段。"
+  "exampleTrans": "系统集成是项目中最具挑战性的阶段。",
+  "mnemonic": "因提-'格瑞-什恩"
  },
  {
   "name": "interface",
@@ -1255,7 +1376,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The user interface needs to be more intuitive.",
-  "exampleTrans": "用户界面需要更加直观。"
+  "exampleTrans": "用户界面需要更加直观。",
+  "mnemonic": "'因-特尔-费斯"
  },
  {
   "name": "firmware",
@@ -1265,7 +1387,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need to update the firmware to fix this bug.",
-  "exampleTrans": "我们需要更新固件来修复这个错误。"
+  "exampleTrans": "我们需要更新固件来修复这个错误。",
+  "mnemonic": "'佛尔-姆-维尔"
  },
  {
   "name": "hardware",
@@ -1275,7 +1398,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Hardware upgrades will improve the machine's processing speed.",
-  "exampleTrans": "硬件升级将提高机器的处理速度。"
+  "exampleTrans": "硬件升级将提高机器的处理速度。",
+  "mnemonic": "'哈德-维尔"
  },
  {
   "name": "software",
@@ -1285,7 +1409,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The software controls the precise movement of the robotic arm.",
-  "exampleTrans": "该软件控制着机械臂的精确移动。"
+  "exampleTrans": "该软件控制着机械臂的精确移动。",
+  "mnemonic": "'索夫特-维尔"
  },
  {
   "name": "configuration",
@@ -1295,7 +1420,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the system configuration before running the test.",
-  "exampleTrans": "运行测试前请检查系统配置。"
+  "exampleTrans": "运行测试前请检查系统配置。",
+  "mnemonic": "肯菲格尤-'瑞-什恩"
  },
  {
   "name": "execution",
@@ -1305,7 +1431,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Flawless execution is essential for meeting the deadline.",
-  "exampleTrans": "无瑕疵的执行对于赶上截止日期至关重要。"
+  "exampleTrans": "无瑕疵的执行对于赶上截止日期至关重要。",
+  "mnemonic": "埃克西-'克尤-什恩"
  },
  {
   "name": "mandatory",
@@ -1315,7 +1442,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Safety training is mandatory for all new operators.",
-  "exampleTrans": "所有新操作员都必须接受强制性的安全培训。"
+  "exampleTrans": "所有新操作员都必须接受强制性的安全培训。",
+  "mnemonic": "'曼-德-拓-瑞"
  },
  {
   "name": "precaution",
@@ -1325,7 +1453,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Take every necessary precaution when handling hazardous chemicals.",
-  "exampleTrans": "处理危险化学品时要采取一切必要的预防措施。"
+  "exampleTrans": "处理危险化学品时要采取一切必要的预防措施。",
+  "mnemonic": "普瑞-'阔-什恩"
  },
  {
   "name": "maintenance",
@@ -1335,7 +1464,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Routine maintenance prevents unexpected machine downtime.",
-  "exampleTrans": "日常维护可防止意外的机器停机。"
+  "exampleTrans": "日常维护可防止意外的机器停机。",
+  "mnemonic": "'梅恩-特-嫩斯"
  },
  {
   "name": "reliable",
@@ -1345,7 +1475,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need a more reliable supplier for these critical parts.",
-  "exampleTrans": "我们需要一个更可靠的关键零件供应商。"
+  "exampleTrans": "我们需要一个更可靠的关键零件供应商。",
+  "mnemonic": "瑞-'赖-额-布"
  },
  {
   "name": "stability",
@@ -1355,7 +1486,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The thermal test proved the stability of the new material.",
-  "exampleTrans": "热测试证明了新材料的稳定性。"
+  "exampleTrans": "热测试证明了新材料的稳定性。",
+  "mnemonic": "斯特-'比-勒-提"
  },
  {
   "name": "efficiency",
@@ -1365,7 +1497,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The new automated line has doubled our production efficiency.",
-  "exampleTrans": "新的自动化生产线使我们的生产效率翻了一番。"
+  "exampleTrans": "新的自动化生产线使我们的生产效率翻了一番。",
+  "mnemonic": "一-'菲-什恩-西"
  },
  {
   "name": "productivity",
@@ -1375,7 +1508,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The management is looking for ways to boost productivity.",
-  "exampleTrans": "管理层正在寻找提高生产力的方法。"
+  "exampleTrans": "管理层正在寻找提高生产力的方法。",
+  "mnemonic": "普柔达克-'提-沃-提"
  },
  {
   "name": "throughput",
@@ -1385,7 +1519,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The maximum throughput of this machine is 500 units per hour.",
-  "exampleTrans": "这台机器的最大产能是每小时500件。"
+  "exampleTrans": "这台机器的最大产能是每小时500件。",
+  "mnemonic": "'斯鲁-普特"
  },
  {
   "name": "automation",
@@ -1395,7 +1530,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Automation reduces labor costs and human error.",
-  "exampleTrans": "自动化降低了人工成本和人为错误。"
+  "exampleTrans": "自动化降低了人工成本和人为错误。",
+  "mnemonic": "奥特-'梅-什恩"
  },
  {
   "name": "robotics",
@@ -1405,7 +1541,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Robotics is playing a bigger role in modern manufacturing.",
-  "exampleTrans": "机器人技术在现代制造业中扮演着越来越重要的角色。"
+  "exampleTrans": "机器人技术在现代制造业中扮演着越来越重要的角色。",
+  "mnemonic": "柔-'巴-提克斯"
  },
  {
   "name": "hazardous",
@@ -1415,7 +1552,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please dispose of the hazardous waste properly.",
-  "exampleTrans": "请妥善处理危险废弃物。"
+  "exampleTrans": "请妥善处理危险废弃物。",
+  "mnemonic": "'哈-泽尔-德斯"
  },
  {
   "name": "environment",
@@ -1425,7 +1563,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We are committed to protecting the environment.",
-  "exampleTrans": "我们致力于保护环境。"
+  "exampleTrans": "我们致力于保护环境。",
+  "mnemonic": "因-'歪-润-门特"
  },
  {
   "name": "sustainable",
@@ -1435,7 +1574,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The company is switching to sustainable energy sources.",
-  "exampleTrans": "公司正在转向使用可持续能源。"
+  "exampleTrans": "公司正在转向使用可持续能源。",
+  "mnemonic": "瑟-'斯-贴-讷-布"
  },
  {
   "name": "paste",
@@ -1446,7 +1586,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the paste volume before starting the SMT print run.",
-  "exampleTrans": "开始 SMT 印刷前请检查锡膏量。"
+  "exampleTrans": "开始 SMT 印刷前请检查锡膏量。",
+  "mnemonic": "佩斯特"
  },
  {
   "name": "coating",
@@ -1457,7 +1598,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The coating protects the PCB from moisture and dust.",
-  "exampleTrans": "涂层可以保护 PCB 不受潮气和灰尘的影响。"
+  "exampleTrans": "涂层可以保护 PCB 不受潮气和灰尘的影响。",
+  "mnemonic": "'阔-汀"
  },
  {
   "name": "repair",
@@ -1468,7 +1610,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Send the faulty fixture to the maintenance team for repair.",
-  "exampleTrans": "请把故障夹具送到维修组进行维修。"
+  "exampleTrans": "请把故障夹具送到维修组进行维修。",
+  "mnemonic": "瑞-'佩尔"
  },
  {
   "name": "qualify",
@@ -1478,7 +1621,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The new supplier must be qualified before we place an order.",
-  "exampleTrans": "新供应商在下单前必须通过认证。"
+  "exampleTrans": "新供应商在下单前必须通过认证。",
+  "mnemonic": "'夸-利-发"
  },
  {
   "name": "audit",
@@ -1489,7 +1633,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The customer will audit our factory next month.",
-  "exampleTrans": "客户下个月将对我们工厂进行审核。"
+  "exampleTrans": "客户下个月将对我们工厂进行审核。",
+  "mnemonic": "'奥-迪特"
  },
  {
   "name": "forwarded",
@@ -1499,7 +1644,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The updated drawing has been forwarded to the production team.",
-  "exampleTrans": "更新后的图纸已转发给生产团队。"
+  "exampleTrans": "更新后的图纸已转发给生产团队。",
+  "mnemonic": "'佛尔-沃尔-迪德"
  },
  {
   "name": "focus",
@@ -1510,7 +1656,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We should focus on the soldering defect first.",
-  "exampleTrans": "我们应该先关注焊接缺陷。"
+  "exampleTrans": "我们应该先关注焊接缺陷。",
+  "mnemonic": "'佛-克斯"
  },
  {
   "name": "fixture",
@@ -1520,7 +1667,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please check the fixture before starting the SMT line.",
-  "exampleTrans": "开始 SMT 产线前请先检查夹具。"
+  "exampleTrans": "开始 SMT 产线前请先检查夹具。",
+  "mnemonic": "'菲克斯-彻尔"
  },
  {
   "name": "escalate",
@@ -1530,7 +1678,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "If the defect repeats, escalate it to the PE team immediately.",
-  "exampleTrans": "如果缺陷重复出现，请立即升级上报给 PE 团队。"
+  "exampleTrans": "如果缺陷重复出现，请立即升级上报给 PE 团队。",
+  "mnemonic": "'埃-斯克-贴特"
  },
  {
   "name": "conformance",
@@ -1540,7 +1689,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need to verify the conformance of this batch to the customer standard.",
-  "exampleTrans": "我们需要核查这批产品是否符合客户标准。"
+  "exampleTrans": "我们需要核查这批产品是否符合客户标准。",
+  "mnemonic": "肯-'佛尔-门斯"
  },
  {
   "name": "rework",
@@ -1550,7 +1700,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "These boards need rework because of a soldering defect.",
-  "exampleTrans": "这些板子因为焊接缺陷需要返工。"
+  "exampleTrans": "这些板子因为焊接缺陷需要返工。",
+  "mnemonic": "'瑞-沃尔克"
  },
  {
   "name": "scrap",
@@ -1561,7 +1712,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Scrap the boards that cannot be repaired.",
-  "exampleTrans": "无法修复的板子要报废处理。"
+  "exampleTrans": "无法修复的板子要报废处理。",
+  "mnemonic": "斯克-拉普"
  },
  {
   "name": "stencil",
@@ -1572,7 +1724,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please clean the stencil before the next SMT print run.",
-  "exampleTrans": "下一次 SMT 印刷前请先清洁钢网。"
+  "exampleTrans": "下一次 SMT 印刷前请先清洁钢网。",
+  "mnemonic": "'斯-腾-索"
  },
  {
   "name": "reflow",
@@ -1582,7 +1735,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The boards go through the reflow oven after component placement.",
-  "exampleTrans": "元器件贴装完成后，板子要经过回流焊炉。"
+  "exampleTrans": "元器件贴装完成后，板子要经过回流焊炉。",
+  "mnemonic": "'瑞-佛漏"
  },
  {
   "name": "feeder",
@@ -1592,7 +1746,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the feeder setup before starting the SMT line.",
-  "exampleTrans": "启动 SMT 产线前请检查供料器的设置。"
+  "exampleTrans": "启动 SMT 产线前请检查供料器的设置。",
+  "mnemonic": "'菲-德尔"
  },
  {
   "name": "torque",
@@ -1603,7 +1758,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Use a torque screwdriver to tighten the screws to the specified value.",
-  "exampleTrans": "请用扭矩螺丝刀把螺丝拧紧到规定值。"
+  "exampleTrans": "请用扭矩螺丝刀把螺丝拧紧到规定值。",
+  "mnemonic": "拓尔克"
  },
  {
   "name": "streamline",
@@ -1613,7 +1769,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We streamlined the handover process to reduce waiting time on the line.",
-  "exampleTrans": "我们简化了交接流程，以减少产线上的等待时间。"
+  "exampleTrans": "我们简化了交接流程，以减少产线上的等待时间。",
+  "mnemonic": "'斯-垂姆-赖恩"
  },
  {
   "name": "discrepancy",
@@ -1623,7 +1780,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Report any discrepancy between the BOM and the actual materials immediately.",
-  "exampleTrans": "发现 BOM 与实际物料有任何不符，请立即上报。"
+  "exampleTrans": "发现 BOM 与实际物料有任何不符，请立即上报。",
+  "mnemonic": "迪-'斯-克瑞-鹏-西"
  },
  {
   "name": "robust",
@@ -1633,7 +1791,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "A robust process keeps quality stable even when operators change shifts.",
-  "exampleTrans": "稳健的工艺即使在操作员换班时也能保持质量稳定。"
+  "exampleTrans": "稳健的工艺即使在操作员换班时也能保持质量稳定。",
+  "mnemonic": "柔-'巴斯特"
  },
  {
   "name": "sampling",
@@ -1643,7 +1802,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We do sampling inspection on every incoming batch of components.",
-  "exampleTrans": "我们对每批来料元器件都做抽样检验。"
+  "exampleTrans": "我们对每批来料元器件都做抽样检验。",
+  "mnemonic": "'三-普林"
  },
  {
   "name": "placement",
@@ -1653,7 +1813,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the component placement before the boards enter the reflow oven.",
-  "exampleTrans": "板子进入回流焊炉前，请检查元器件的贴装位置。"
+  "exampleTrans": "板子进入回流焊炉前，请检查元器件的贴装位置。",
+  "mnemonic": "'普-雷斯-门特"
  },
  {
   "name": "align",
@@ -1663,7 +1824,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Align the PCB with the fixture before tightening the screws.",
-  "exampleTrans": "拧紧螺丝前，请先把 PCB 与夹具对准。"
+  "exampleTrans": "拧紧螺丝前，请先把 PCB 与夹具对准。",
+  "mnemonic": "额-'赖恩"
  },
  {
   "name": "nozzle",
@@ -1673,7 +1835,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Replace the nozzle if the placement machine keeps dropping components.",
-  "exampleTrans": "如果贴片机总是掉件，请更换吸嘴。"
+  "exampleTrans": "如果贴片机总是掉件，请更换吸嘴。",
+  "mnemonic": "'闹-佐"
  },
  {
   "name": "preventive",
@@ -1683,7 +1846,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Preventive maintenance keeps the SMT line running without sudden stops.",
-  "exampleTrans": "预防性维护能让 SMT 产线持续运转，避免突然停机。"
+  "exampleTrans": "预防性维护能让 SMT 产线持续运转，避免突然停机。",
+  "mnemonic": "普瑞-'文-提夫"
  },
  {
   "name": "segregate",
@@ -1693,7 +1857,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Segregate the defective boards from the good ones immediately.",
-  "exampleTrans": "请立即把不良板与良品分开隔离存放。"
+  "exampleTrans": "请立即把不良板与良品分开隔离存放。",
+  "mnemonic": "'赛-格瑞-给特"
  },
  {
   "name": "solderability",
@@ -1703,7 +1868,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Poor solderability of the component leads caused cold solder joints on the boards.",
-  "exampleTrans": "元器件引脚可焊性差，导致板子上出现了冷焊点。"
+  "exampleTrans": "元器件引脚可焊性差，导致板子上出现了冷焊点。",
+  "mnemonic": "萨德瑞-'比-勒-提"
  },
  {
   "name": "expedite",
@@ -1713,7 +1879,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please expedite this urgent order — the customer needs the boards by Friday.",
-  "exampleTrans": "请加快处理这批加急订单——客户周五就要拿到板子。"
+  "exampleTrans": "请加快处理这批加急订单——客户周五就要拿到板子。",
+  "mnemonic": "'埃克斯-坡-戴特"
  },
  {
   "name": "conformal",
@@ -1723,7 +1890,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Apply a conformal coating to protect the PCB from moisture in the workshop.",
-  "exampleTrans": "给 PCB 涂覆一层三防漆，防止车间潮气侵蚀。"
+  "exampleTrans": "给 PCB 涂覆一层三防漆，防止车间潮气侵蚀。",
+  "mnemonic": "肯-'佛尔-莫"
  },
  {
   "name": "bottleneck",
@@ -1733,7 +1901,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The reflow oven is the bottleneck of our SMT line during peak production.",
-  "exampleTrans": "生产高峰期，回流焊炉是我们 SMT 产线的瓶颈环节。"
+  "exampleTrans": "生产高峰期，回流焊炉是我们 SMT 产线的瓶颈环节。",
+  "mnemonic": "'巴-特-耐克"
  },
  {
   "name": "rectify",
@@ -1743,7 +1912,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We must rectify the process issue before the next production run starts.",
-  "exampleTrans": "下一批生产开始前，我们必须先整改这个工艺问题。"
+  "exampleTrans": "下一批生产开始前，我们必须先整改这个工艺问题。",
+  "mnemonic": "'瑞克-提-发"
  },
  {
   "name": "dispense",
@@ -1753,7 +1923,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Use the dispenser to dispense the adhesive evenly before mounting the components.",
-  "exampleTrans": "贴装元器件之前，先用点胶机把胶水均匀地点好。"
+  "exampleTrans": "贴装元器件之前，先用点胶机把胶水均匀地点好。",
+  "mnemonic": "迪-'斯-鹏斯"
  },
  {
   "name": "adhesive",
@@ -1764,7 +1935,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the adhesive strength before the boards go into the reflow oven.",
-  "exampleTrans": "板子进回流焊炉之前，先检查胶水的粘合强度。"
+  "exampleTrans": "板子进回流焊炉之前，先检查胶水的粘合强度。",
+  "mnemonic": "额德-'希-西夫"
  },
  {
   "name": "consistency",
@@ -1774,7 +1946,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Good process consistency keeps the defect rate low across different shifts.",
-  "exampleTrans": "良好的工艺一致性让不同班次的不良率都保持在低位。"
+  "exampleTrans": "良好的工艺一致性让不同班次的不良率都保持在低位。",
+  "mnemonic": "肯-'西-斯腾-西"
  },
  {
   "name": "intermittent",
@@ -1784,7 +1957,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "An intermittent fault is hard to catch because it only appears from time to time.",
-  "exampleTrans": "间歇性故障很难抓，因为它只是时有时无地出现。"
+  "exampleTrans": "间歇性故障很难抓，因为它只是时有时无地出现。",
+  "mnemonic": "因特尔-'米-腾特"
  },
  {
   "name": "uptime",
@@ -1794,7 +1968,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Keeping machine uptime high is key to meeting this week’s production plan.",
-  "exampleTrans": "保持设备长时间正常运行是完成本周生产计划的关键。"
+  "exampleTrans": "保持设备长时间正常运行是完成本周生产计划的关键。",
+  "mnemonic": "'阿普-泰姆"
  },
  {
   "name": "nonconformity",
@@ -1804,7 +1979,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The auditor raised a nonconformity because the solder paste thickness was out of specification.",
-  "exampleTrans": "审核员开出了一项不符合项，因为锡膏厚度超出了规格要求。"
+  "exampleTrans": "审核员开出了一项不符合项，因为锡膏厚度超出了规格要求。",
+  "mnemonic": "闹肯-'佛尔-么-提"
  },
  {
   "name": "squeegee",
@@ -1814,7 +1990,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the squeegee pressure and angle before starting the stencil printing run.",
-  "exampleTrans": "开始钢网印刷前，请检查刮刀的压力和角度。"
+  "exampleTrans": "开始钢网印刷前，请检查刮刀的压力和角度。",
+  "mnemonic": "'斯-夸-吉"
  },
  {
   "name": "gauge",
@@ -1825,7 +2002,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Use a feeler gauge to check the gap between the placement nozzle and the PCB.",
-  "exampleTrans": "用塞尺检查贴装吸嘴与 PCB 之间的间隙。"
+  "exampleTrans": "用塞尺检查贴装吸嘴与 PCB 之间的间隙。",
+  "mnemonic": "给吉"
  },
  {
   "name": "jig",
@@ -1835,7 +2013,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Put the board into the test jig before running the functional test.",
-  "exampleTrans": "运行功能测试前，请把电路板放入测试治具。"
+  "exampleTrans": "运行功能测试前，请把电路板放入测试治具。",
+  "mnemonic": "吉格"
  },
  {
   "name": "concession",
@@ -1845,7 +2024,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We requested a concession from the customer for the parts with slight color variation.",
-  "exampleTrans": "针对颜色略有差异的这批零件，我们向客户申请了让步接收。"
+  "exampleTrans": "针对颜色略有差异的这批零件，我们向客户申请了让步接收。",
+  "mnemonic": "肯-'赛-什恩"
  },
  {
   "name": "flux",
@@ -1855,7 +2035,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Apply flux evenly on the pads before soldering the QFP by hand.",
-  "exampleTrans": "手工焊接 QFP 之前，请在焊盘上均匀涂抹助焊剂。"
+  "exampleTrans": "手工焊接 QFP 之前，请在焊盘上均匀涂抹助焊剂。",
+  "mnemonic": "弗-拉克斯"
  },
  {
   "name": "changeover",
@@ -1865,7 +2046,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The changeover to the new product takes about forty minutes, including feeder setup.",
-  "exampleTrans": "换线到新产品大约需要四十分钟，包括供料器的准备。"
+  "exampleTrans": "换线到新产品大约需要四十分钟，包括供料器的准备。",
+  "mnemonic": "'陈-乔-沃尔"
  },
  {
   "name": "kitting",
@@ -1875,7 +2057,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Kitting must be finished before the shift starts so the line does not wait for parts.",
-  "exampleTrans": "备料必须在班前完成，以免产线等料。"
+  "exampleTrans": "备料必须在班前完成，以免产线等料。",
+  "mnemonic": "'克-汀"
  },
  {
   "name": "moisture",
@@ -1885,7 +2068,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Store moisture-sensitive components in the dry cabinet below ten percent humidity.",
-  "exampleTrans": "潮敏元器件应存放在湿度低于百分之十的防潮柜中。"
+  "exampleTrans": "潮敏元器件应存放在湿度低于百分之十的防潮柜中。",
+  "mnemonic": "'莫伊-斯-彻尔"
  },
  {
   "name": "first article",
@@ -1895,7 +2079,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The first article passed inspection, so mass production can start.",
-  "exampleTrans": "首件检验通过，可以开始批量生产了。"
+  "exampleTrans": "首件检验通过，可以开始批量生产了。",
+  "mnemonic": "'佛斯特 '阿-提-科"
  },
  {
   "name": "tombstoning",
@@ -1905,7 +2090,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Tombstoning often happens when the two ends of a small chip heat up unevenly during reflow.",
-  "exampleTrans": "小贴片两端在回流焊时受热不均，经常会出现立碑缺陷。"
+  "exampleTrans": "小贴片两端在回流焊时受热不均，经常会出现立碑缺陷。",
+  "mnemonic": "'图姆-斯-拓-宁"
  },
  {
   "name": "bridging",
@@ -1915,7 +2101,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check for bridging between the fine-pitch QFP pins after soldering.",
-  "exampleTrans": "焊接后请检查细间距 QFP 引脚之间是否有桥连。"
+  "exampleTrans": "焊接后请检查细间距 QFP 引脚之间是否有桥连。",
+  "mnemonic": "'布-瑞-金"
  },
  {
   "name": "voiding",
@@ -1925,7 +2112,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Excessive voiding in the solder joint can weaken the connection and cause failure.",
-  "exampleTrans": "焊点中过多的空洞会削弱连接强度，导致失效。"
+  "exampleTrans": "焊点中过多的空洞会削弱连接强度，导致失效。",
+  "mnemonic": "'沃伊-丁"
  },
  {
   "name": "workmanship",
@@ -1935,7 +2123,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Good workmanship is essential for passing the customer audit.",
-  "exampleTrans": "良好的做工对通过客户审核至关重要。"
+  "exampleTrans": "良好的做工对通过客户审核至关重要。",
+  "mnemonic": "'沃尔克-门-希普"
  },
  {
   "name": "wettability",
@@ -1945,7 +2134,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Poor wettability of the pad can lead to weak solder joints.",
-  "exampleTrans": "焊盘润湿性差会导致焊点强度不足。"
+  "exampleTrans": "焊盘润湿性差会导致焊点强度不足。",
+  "mnemonic": "韦特-'比-勒-提"
  },
  {
   "name": "delamination",
@@ -1955,7 +2145,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Delamination of the PCB substrate can occur after repeated thermal stress.",
-  "exampleTrans": "PCB 基材在反复热应力后可能会出现分层。"
+  "exampleTrans": "PCB 基材在反复热应力后可能会出现分层。",
+  "mnemonic": "迪拉米-'内-什恩"
  },
  {
   "name": "outgassing",
@@ -1965,7 +2156,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Outgassing from the adhesive during curing can create voids in the solder joint.",
-  "exampleTrans": "胶粘剂在固化过程中的释气会在焊点中形成空洞。"
+  "exampleTrans": "胶粘剂在固化过程中的释气会在焊点中形成空洞。",
+  "mnemonic": "奥特-'盖-兴"
  },
  {
   "name": "underfill",
@@ -1975,7 +2167,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Underfill is applied beneath the BGA to improve mechanical reliability.",
-  "exampleTrans": "BGA 底部会填充底部填充胶以提高机械可靠性。"
+  "exampleTrans": "BGA 底部会填充底部填充胶以提高机械可靠性。",
+  "mnemonic": "'安-德尔-菲尔"
  },
  {
   "name": "oxidation",
@@ -1985,7 +2178,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Oxidation on the copper pad surface can reduce solderability.",
-  "exampleTrans": "铜焊盘表面的氧化会降低可焊性。"
+  "exampleTrans": "铜焊盘表面的氧化会降低可焊性。",
+  "mnemonic": "阿克西-'得-什恩"
  },
  {
   "name": "misalignment",
@@ -1995,7 +2189,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Component misalignment detected by the AOI must be corrected before reflow.",
-  "exampleTrans": "AOI 检测到的元器件错位必须在回流焊前纠正。"
+  "exampleTrans": "AOI 检测到的元器件错位必须在回流焊前纠正。",
+  "mnemonic": "米瑟-'赖恩-门特"
  },
  {
   "name": "fiducial",
@@ -2006,7 +2201,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The placement machine aligns the board by its fiducials before mounting components.",
-  "exampleTrans": "贴片机在贴装元器件前，先靠基准标记对准板子的位置。"
+  "exampleTrans": "贴片机在贴装元器件前，先靠基准标记对准板子的位置。",
+  "mnemonic": "菲-'杜-绍"
  },
  {
   "name": "warpage",
@@ -2016,7 +2212,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Excessive warpage can cause poor solder joints after reflow.",
-  "exampleTrans": "翘曲过大可能导致回流焊后焊点不良。"
+  "exampleTrans": "翘曲过大可能导致回流焊后焊点不良。",
+  "mnemonic": "'沃尔-皮吉"
  },
  {
   "name": "coplanarity",
@@ -2026,7 +2223,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Poor coplanarity of the leads may result in open joints.",
-  "exampleTrans": "引脚共面性差可能造成虚焊。"
+  "exampleTrans": "引脚共面性差可能造成虚焊。",
+  "mnemonic": "阔普勒-'耐-瑞-提"
  },
  {
   "name": "polarity",
@@ -2036,7 +2234,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the polarity of the capacitor before soldering.",
-  "exampleTrans": "焊接前先确认电容的极性。"
+  "exampleTrans": "焊接前先确认电容的极性。",
+  "mnemonic": "坡-'拉-瑞-提"
  },
  {
   "name": "singulation",
@@ -2046,7 +2245,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Singulation separates each board from the panel after assembly.",
-  "exampleTrans": "分板是在组装后把每块板从拼板上分离出来。"
+  "exampleTrans": "分板是在组装后把每块板从拼板上分离出来。",
+  "mnemonic": "辛格尤-'雷-什恩"
  },
  {
   "name": "aperture",
@@ -2056,7 +2256,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The aperture size controls how much paste is printed.",
-  "exampleTrans": "开孔大小决定锡膏的印刷量。"
+  "exampleTrans": "开孔大小决定锡膏的印刷量。",
+  "mnemonic": "'阿-坡尔-彻尔"
  },
  {
   "name": "masking",
@@ -2066,7 +2267,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Masking protects the connector during conformal coating.",
-  "exampleTrans": "遮蔽可以在三防涂覆时保护连接器。"
+  "exampleTrans": "遮蔽可以在三防涂覆时保护连接器。",
+  "mnemonic": "'马-斯金"
  },
  {
   "name": "Kapton",
@@ -2076,7 +2278,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Use Kapton tape to cover the areas that must stay clean.",
-  "exampleTrans": "用聚酰亚胺胶带盖住必须保持干净的区域。"
+  "exampleTrans": "用聚酰亚胺胶带盖住必须保持干净的区域。",
+  "mnemonic": "'卡普-拓恩"
  },
  {
   "name": "gasket",
@@ -2086,7 +2289,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The gasket seals the gap between the cover and the housing.",
-  "exampleTrans": "密封垫封住了盖板和机壳之间的缝隙。"
+  "exampleTrans": "密封垫封住了盖板和机壳之间的缝隙。",
+  "mnemonic": "'盖-斯-克特"
  },
  {
   "name": "dross",
@@ -2096,7 +2300,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Remove the dross from the solder pot every shift.",
-  "exampleTrans": "每班都要清理锡炉里的锡渣。"
+  "exampleTrans": "每班都要清理锡炉里的锡渣。",
+  "mnemonic": "德-若斯"
  },
  {
   "name": "thermocouple",
@@ -2106,7 +2311,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Attach the thermocouple to the board before running the reflow profile.",
-  "exampleTrans": "跑回流温度曲线之前，先把热电偶贴到板子上。"
+  "exampleTrans": "跑回流温度曲线之前，先把热电偶贴到板子上。",
+  "mnemonic": "'瑟尔-莫-卡-普"
  },
  {
   "name": "heatsink",
@@ -2116,7 +2322,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The heatsink is mounted on the chip with a thermal pad.",
-  "exampleTrans": "散热片通过导热垫安装在芯片上。"
+  "exampleTrans": "散热片通过导热垫安装在芯片上。",
+  "mnemonic": "'希特-辛克"
  },
  {
   "name": "curing",
@@ -2126,7 +2333,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The adhesive needs full curing before the board is handled.",
-  "exampleTrans": "胶水完全固化后才能搬动板子。"
+  "exampleTrans": "胶水完全固化后才能搬动板子。",
+  "mnemonic": "'克尤-瑞恩"
  },
  {
   "name": "viscosity",
@@ -2136,7 +2344,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "High viscosity paste may not release cleanly from the stencil.",
-  "exampleTrans": "粘度太高的锡膏可能无法从钢网干净脱模。"
+  "exampleTrans": "粘度太高的锡膏可能无法从钢网干净脱模。",
+  "mnemonic": "维-'斯-卡-瑟-提"
  },
  {
   "name": "desiccant",
@@ -2146,7 +2355,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Put fresh desiccant in the bag before sealing the moisture-sensitive parts.",
-  "exampleTrans": "密封湿敏元件之前，先在袋子里放新的干燥剂。"
+  "exampleTrans": "密封湿敏元件之前，先在袋子里放新的干燥剂。",
+  "mnemonic": "'得-西-肯特"
  },
  {
   "name": "quotation",
@@ -2156,7 +2366,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We will send the quotation within two working days.",
-  "exampleTrans": "我们将在两个工作日内发送报价。"
+  "exampleTrans": "我们将在两个工作日内发送报价。",
+  "mnemonic": "夸喔-'贴-什恩"
  },
  {
   "name": "ramp",
@@ -2167,7 +2378,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "A steep ramp may cause component cracking.",
-  "exampleTrans": "升温速率太快可能导致元器件开裂。"
+  "exampleTrans": "升温速率太快可能导致元器件开裂。",
+  "mnemonic": "拉姆普"
  },
  {
   "name": "contamination",
@@ -2177,7 +2389,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Fingerprint contamination can affect coating adhesion.",
-  "exampleTrans": "指纹污染会影响涂覆附着力。"
+  "exampleTrans": "指纹污染会影响涂覆附着力。",
+  "mnemonic": "肯塔米-'内-什恩"
  },
  {
   "name": "dwell",
@@ -2188,7 +2401,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Longer dwell helps the solder wet the pad fully.",
-  "exampleTrans": "更长的停留时间有助于焊锡充分润湿焊盘。"
+  "exampleTrans": "更长的停留时间有助于焊锡充分润湿焊盘。",
+  "mnemonic": "德-韦尔"
  },
  {
   "name": "inquiry",
@@ -2198,7 +2412,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We received an inquiry for a new SMT assembly project.",
-  "exampleTrans": "我们收到一个新 SMT 组装项目的询价。"
+  "exampleTrans": "我们收到一个新 SMT 组装项目的询价。",
+  "mnemonic": "因-'夸-瑞"
  },
  {
   "name": "commitment",
@@ -2208,7 +2423,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Our commitment is to ship on the agreed date.",
-  "exampleTrans": "我们的承诺是按约定日期出货。"
+  "exampleTrans": "我们的承诺是按约定日期出货。",
+  "mnemonic": "肯-'米特-门特"
  },
  {
   "name": "timeline",
@@ -2218,7 +2434,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The timeline may shift if the components arrive late.",
-  "exampleTrans": "如果元器件迟到，进度安排可能会推迟。"
+  "exampleTrans": "如果元器件迟到，进度安排可能会推迟。",
+  "mnemonic": "'泰姆-赖恩"
  },
  {
   "name": "microscope",
@@ -2228,7 +2445,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the solder joints under the microscope.",
-  "exampleTrans": "在显微镜下检查焊点。"
+  "exampleTrans": "在显微镜下检查焊点。",
+  "mnemonic": "'迈-克柔-斯阔普"
  },
  {
   "name": "magnification",
@@ -2238,7 +2456,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Use higher magnification to inspect the fine pins.",
-  "exampleTrans": "用更高的放大倍率检查细引脚。"
+  "exampleTrans": "用更高的放大倍率检查细引脚。",
+  "mnemonic": "麦格尼菲-'开-什恩"
  },
  {
   "name": "conveyor",
@@ -2248,7 +2467,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The board moves through the oven on a conveyor.",
-  "exampleTrans": "板子由传送带送进回流炉。"
+  "exampleTrans": "板子由传送带送进回流炉。",
+  "mnemonic": "肯-'维-尔"
  },
  {
   "name": "storage",
@@ -2258,7 +2478,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Keep the boards in dry storage before assembly.",
-  "exampleTrans": "组装前把板子存放在干燥环境中。"
+  "exampleTrans": "组装前把板子存放在干燥环境中。",
+  "mnemonic": "'斯-拓-瑞吉"
  },
  {
   "name": "humidity",
@@ -2268,7 +2489,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "High humidity increases the risk of moisture damage.",
-  "exampleTrans": "湿度高会增加受潮损坏的风险。"
+  "exampleTrans": "湿度高会增加受潮损坏的风险。",
+  "mnemonic": "尤-'米-德-提"
  },
  {
   "name": "clarification",
@@ -2278,7 +2500,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please provide clarification on the PCB finish requirement.",
-  "exampleTrans": "请澄清 PCB 表面处理的要求。"
+  "exampleTrans": "请澄清 PCB 表面处理的要求。",
+  "mnemonic": "克拉瑞菲-'开-什恩"
  },
  {
   "name": "shipment",
@@ -2288,7 +2511,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The shipment will leave the factory tomorrow.",
-  "exampleTrans": "这批货明天从工厂发出。"
+  "exampleTrans": "这批货明天从工厂发出。",
+  "mnemonic": "'希普-门特"
  },
  {
   "name": "soak",
@@ -2299,7 +2523,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The soak zone evens out the board temperature.",
-  "exampleTrans": "恒温区使板子温度均匀。"
+  "exampleTrans": "恒温区使板子温度均匀。",
+  "mnemonic": "索克"
  },
  {
   "name": "splice",
@@ -2309,7 +2534,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Splice the new reel before the feeder runs out.",
-  "exampleTrans": "在飞达用完前先接上新料盘。"
+  "exampleTrans": "在飞达用完前先接上新料盘。",
+  "mnemonic": "斯-普-赖斯"
  },
  {
   "name": "reel",
@@ -2320,7 +2546,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Each reel is labeled with the part number.",
-  "exampleTrans": "每个料盘都标有料号。"
+  "exampleTrans": "每个料盘都标有料号。",
+  "mnemonic": "瑞尔"
  },
  {
   "name": "baking",
@@ -2331,7 +2558,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Baking removes moisture from sensitive components.",
-  "exampleTrans": "烘烤可以去除湿敏元器件中的潮气。"
+  "exampleTrans": "烘烤可以去除湿敏元器件中的潮气。",
+  "mnemonic": "'贝-金"
  },
  {
   "name": "handling",
@@ -2341,7 +2569,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Careful handling prevents board damage.",
-  "exampleTrans": "小心搬运可以防止板子损坏。"
+  "exampleTrans": "小心搬运可以防止板子损坏。",
+  "mnemonic": "'汉-德林"
  },
  {
   "name": "complaint",
@@ -2351,7 +2580,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We received a complaint about bridging on the last shipment.",
-  "exampleTrans": "我们收到关于上一批出货桥连的客诉。"
+  "exampleTrans": "我们收到关于上一批出货桥连的客诉。",
+  "mnemonic": "肯-'普-雷恩特"
  },
  {
   "name": "requirement",
@@ -2361,7 +2591,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This requirement must be met for customer approval.",
-  "exampleTrans": "必须满足这项要求才能获得客户批准。"
+  "exampleTrans": "必须满足这项要求才能获得客户批准。",
+  "mnemonic": "瑞-'夸-尔-门特"
  },
  {
   "name": "feedback",
@@ -2371,7 +2602,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We appreciate your feedback on the trial samples.",
-  "exampleTrans": "感谢您对试产样品的反馈。"
+  "exampleTrans": "感谢您对试产样品的反馈。",
+  "mnemonic": "'菲德-巴克"
  },
  {
   "name": "labeling",
@@ -2381,7 +2613,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Correct labeling helps trace each production lot.",
-  "exampleTrans": "正确的贴标有助于追溯每个生产批次。"
+  "exampleTrans": "正确的贴标有助于追溯每个生产批次。",
+  "mnemonic": "'雷-布林"
  },
  {
   "name": "deadline",
@@ -2391,7 +2624,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need the files before the deadline on Friday.",
-  "exampleTrans": "我们需要在周五截止日期前收到文件。"
+  "exampleTrans": "我们需要在周五截止日期前收到文件。",
+  "mnemonic": "'得德-赖恩"
  },
  {
   "name": "profiling",
@@ -2401,7 +2635,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Thermal profiling shows the peak temperature is within the limit.",
-  "exampleTrans": "炉温曲线测试显示峰值温度在限值内。"
+  "exampleTrans": "炉温曲线测试显示峰值温度在限值内。",
+  "mnemonic": "'普-柔-发-林"
  },
  {
   "name": "capacitance",
@@ -2411,7 +2646,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the capacitance value before placement.",
-  "exampleTrans": "贴片前检查电容值。"
+  "exampleTrans": "贴片前检查电容值。",
+  "mnemonic": "肯-'帕-西-腾斯"
  },
  {
   "name": "forecast",
@@ -2422,7 +2658,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please share your forecast for next quarter.",
-  "exampleTrans": "请分享下季度的预测。"
+  "exampleTrans": "请分享下季度的预测。",
+  "mnemonic": "'佛尔-卡斯特"
  },
  {
   "name": "impedance",
@@ -2432,7 +2669,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Impedance must stay within the design limit.",
-  "exampleTrans": "阻抗必须保持在设计限值内。"
+  "exampleTrans": "阻抗必须保持在设计限值内。",
+  "mnemonic": "因-'皮-登斯"
  },
  {
   "name": "milestone",
@@ -2442,7 +2680,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The first milestone is sample approval.",
-  "exampleTrans": "第一个里程碑是样品批准。"
+  "exampleTrans": "第一个里程碑是样品批准。",
+  "mnemonic": "'迈尔-斯-拓恩"
  },
  {
   "name": "acceptance",
@@ -2452,7 +2691,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Acceptance depends on the inspection result.",
-  "exampleTrans": "验收取决于检验结果。"
+  "exampleTrans": "验收取决于检验结果。",
+  "mnemonic": "额克-'赛-普腾斯"
  },
  {
   "name": "residue",
@@ -2462,7 +2702,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Flux residue may cause corrosion over time.",
-  "exampleTrans": "助焊剂残留久了可能引起腐蚀。"
+  "exampleTrans": "助焊剂残留久了可能引起腐蚀。",
+  "mnemonic": "'瑞-贼-杜"
  },
  {
   "name": "whisker",
@@ -2472,7 +2713,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "A tin whisker can short adjacent pins.",
-  "exampleTrans": "锡须可能使相邻引脚短路。"
+  "exampleTrans": "锡须可能使相邻引脚短路。",
+  "mnemonic": "'威-斯克尔"
  },
  {
   "name": "accuracy",
@@ -2482,7 +2724,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Placement accuracy improves with regular calibration.",
-  "exampleTrans": "定期校准能提高贴片精度。"
+  "exampleTrans": "定期校准能提高贴片精度。",
+  "mnemonic": "'阿-克尤-瑞-西"
  },
  {
   "name": "offset",
@@ -2493,7 +2736,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Correct the offset before the next panel.",
-  "exampleTrans": "下一块板前修正偏移。"
+  "exampleTrans": "下一块板前修正偏移。",
+  "mnemonic": "'奥夫-塞特"
  },
  {
   "name": "discount",
@@ -2504,7 +2748,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We can offer a discount for larger volumes.",
-  "exampleTrans": "量大我们可以给折扣。"
+  "exampleTrans": "量大我们可以给折扣。",
+  "mnemonic": "'迪-斯-考恩特"
  },
  {
   "name": "capacity",
@@ -2514,7 +2759,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Line capacity is limited by the oven.",
-  "exampleTrans": "产线产能受回流炉限制。"
+  "exampleTrans": "产线产能受回流炉限制。",
+  "mnemonic": "肯-'帕-瑟-提"
  },
  {
   "name": "negotiation",
@@ -2524,7 +2770,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Price negotiation will continue next week.",
-  "exampleTrans": "价格谈判下周继续。"
+  "exampleTrans": "价格谈判下周继续。",
+  "mnemonic": "尼-够-西-'诶-什恩"
  },
  {
   "name": "substrate",
@@ -2534,7 +2781,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The substrate surface must be clean before printing.",
-  "exampleTrans": "印刷前基板表面必须干净。"
+  "exampleTrans": "印刷前基板表面必须干净。",
+  "mnemonic": "'萨布-斯-垂特"
  },
  {
   "name": "capability",
@@ -2544,7 +2792,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Process capability shows whether we can meet the tolerance.",
-  "exampleTrans": "制程能力显示我们能否满足公差。"
+  "exampleTrans": "制程能力显示我们能否满足公差。",
+  "mnemonic": "开-坡-'比-勒-提"
  },
  {
   "name": "satisfaction",
@@ -2554,7 +2803,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Customer satisfaction is our top priority.",
-  "exampleTrans": "客户满意度是我们的首要目标。"
+  "exampleTrans": "客户满意度是我们的首要目标。",
+  "mnemonic": "萨-提-斯-'法克-什恩"
  },
  {
   "name": "waiver",
@@ -2564,7 +2814,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "A waiver is needed before shipping with this deviation.",
-  "exampleTrans": "带此偏差出货前需要豁免批准。"
+  "exampleTrans": "带此偏差出货前需要豁免批准。",
+  "mnemonic": "'维-沃尔"
  },
  {
   "name": "proposal",
@@ -2574,7 +2825,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Our proposal includes a cost reduction plan.",
-  "exampleTrans": "我们的提案包含降本计划。"
+  "exampleTrans": "我们的提案包含降本计划。",
+  "mnemonic": "坡-'坡-佐"
  },
  {
   "name": "response",
@@ -2584,7 +2836,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We will send our response within one day.",
-  "exampleTrans": "我们将在一天内回复。"
+  "exampleTrans": "我们将在一天内回复。",
+  "mnemonic": "瑞-'斯-庞斯"
  },
  {
   "name": "sensor",
@@ -2594,7 +2847,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The sensor detects boards entering the oven.",
-  "exampleTrans": "传感器检测进入回流炉的板子。"
+  "exampleTrans": "传感器检测进入回流炉的板子。",
+  "mnemonic": "'森-瑟尔"
  },
  {
   "name": "repeatability",
@@ -2604,7 +2858,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Good repeatability means the process is stable.",
-  "exampleTrans": "重复性好说明制程稳定。"
+  "exampleTrans": "重复性好说明制程稳定。",
+  "mnemonic": "瑞-皮-特-'比-勒-提"
  },
  {
   "name": "plating",
@@ -2614,7 +2869,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Plating thickness affects solderability.",
-  "exampleTrans": "镀层厚度会影响可焊性。"
+  "exampleTrans": "镀层厚度会影响可焊性。",
+  "mnemonic": "'普-雷-汀"
  },
  {
   "name": "risk",
@@ -2625,7 +2881,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The main risk is material shortage.",
-  "exampleTrans": "主要风险是物料短缺。"
+  "exampleTrans": "主要风险是物料短缺。",
+  "mnemonic": "瑞斯克"
  },
  {
   "name": "downtime",
@@ -2635,7 +2892,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Downtime increased because of feeder jams.",
-  "exampleTrans": "飞达卡料导致停机时间增加。"
+  "exampleTrans": "飞达卡料导致停机时间增加。",
+  "mnemonic": "'当-泰姆"
  },
  {
   "name": "variation",
@@ -2645,7 +2903,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Too much variation leads to unstable yield.",
-  "exampleTrans": "变异过大导致良率不稳定。"
+  "exampleTrans": "变异过大导致良率不稳定。",
+  "mnemonic": "维-瑞-'诶-什恩"
  },
  {
   "name": "etching",
@@ -2655,7 +2914,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Etching removes unwanted copper from the board.",
-  "exampleTrans": "蚀刻去除板上多余的铜。"
+  "exampleTrans": "蚀刻去除板上多余的铜。",
+  "mnemonic": "'诶-青"
  },
  {
   "name": "invoice",
@@ -2665,7 +2925,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please issue the invoice after shipment.",
-  "exampleTrans": "出货后请开具发票。"
+  "exampleTrans": "出货后请开具发票。",
+  "mnemonic": "'因-沃伊斯"
  },
  {
   "name": "solvent",
@@ -2675,7 +2936,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Clean the stencil with solvent.",
-  "exampleTrans": "用溶剂清洁钢网。"
+  "exampleTrans": "用溶剂清洁钢网。",
+  "mnemonic": "'索尔-文特"
  },
  {
   "name": "fastener",
@@ -2685,7 +2947,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Choose the right fastener for the cover.",
-  "exampleTrans": "为盖板选合适的紧固件。"
+  "exampleTrans": "为盖板选合适的紧固件。",
+  "mnemonic": "'法-斯-讷尔"
  },
  {
   "name": "agreement",
@@ -2695,7 +2958,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We reached an agreement on the delivery date.",
-  "exampleTrans": "我们就交付日期达成了协议。"
+  "exampleTrans": "我们就交付日期达成了协议。",
+  "mnemonic": "额-'格瑞-门特"
  },
  {
   "name": "budget",
@@ -2705,7 +2969,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The budget for new equipment is approved.",
-  "exampleTrans": "新设备预算已批准。"
+  "exampleTrans": "新设备预算已批准。",
+  "mnemonic": "'巴-吉特"
  },
  {
   "name": "vibration",
@@ -2715,7 +2980,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Vibration during transport may loosen screws.",
-  "exampleTrans": "运输振动可能使螺丝松动。"
+  "exampleTrans": "运输振动可能使螺丝松动。",
+  "mnemonic": "歪-'布瑞-什恩"
  },
  {
   "name": "extension",
@@ -2725,7 +2991,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "We need a one-week extension for this order.",
-  "exampleTrans": "这批订单我们需要延期一周。"
+  "exampleTrans": "这批订单我们需要延期一周。",
+  "mnemonic": "因-'斯-腾-什恩"
  },
  {
   "name": "airflow",
@@ -2735,7 +3002,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Keep airflow stable inside the oven.",
-  "exampleTrans": "保持炉内气流稳定。"
+  "exampleTrans": "保持炉内气流稳定。",
+  "mnemonic": "'艾尔-佛漏"
  },
  {
   "name": "laminate",
@@ -2746,7 +3014,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The laminate thickness affects warpage.",
-  "exampleTrans": "层压板厚度影响翘曲。"
+  "exampleTrans": "层压板厚度影响翘曲。",
+  "mnemonic": "'拉-米-讷特"
  },
  {
   "name": "rotation",
@@ -2756,7 +3025,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the rotation angle of the chip.",
-  "exampleTrans": "检查芯片的旋转角度。"
+  "exampleTrans": "检查芯片的旋转角度。",
+  "mnemonic": "柔-'贴-什恩"
  },
  {
   "name": "inductance",
@@ -2766,7 +3036,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Measure the inductance before assembly.",
-  "exampleTrans": "组装前测量电感。"
+  "exampleTrans": "组装前测量电感。",
+  "mnemonic": "因-'达克-腾斯"
  },
  {
   "name": "agenda",
@@ -2776,7 +3047,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Please send the agenda before the meeting.",
-  "exampleTrans": "会议前请发送议程。"
+  "exampleTrans": "会议前请发送议程。",
+  "mnemonic": "额-'金-德"
  },
  {
   "name": "scanner",
@@ -2786,7 +3058,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The scanner reads the barcode automatically.",
-  "exampleTrans": "扫描仪自动读取条形码。"
+  "exampleTrans": "扫描仪自动读取条形码。",
+  "mnemonic": "'斯-凯-讷尔"
  },
  {
   "name": "footprint",
@@ -2796,7 +3069,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Check the footprint before releasing the PCB design.",
-  "exampleTrans": "发布 PCB 设计前检查焊盘图形。"
+  "exampleTrans": "发布 PCB 设计前检查焊盘图形。",
+  "mnemonic": "'福特-普润特"
  },
  {
   "name": "insulation",
@@ -2806,7 +3080,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Damaged insulation can cause a short circuit.",
-  "exampleTrans": "绝缘破损可能造成短路。"
+  "exampleTrans": "绝缘破损可能造成短路。",
+  "mnemonic": "因-瑟-'雷-什恩"
  },
  {
   "name": "clamp",
@@ -2817,7 +3092,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Clamp the board before routing.",
-  "exampleTrans": "分板前夹紧板子。"
+  "exampleTrans": "分板前夹紧板子。",
+  "mnemonic": "克-兰普"
  },
  {
   "name": "claim",
@@ -2828,7 +3104,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The customer filed a claim for the damaged boards.",
-  "exampleTrans": "客户对损坏的板子提出了索赔。"
+  "exampleTrans": "客户对损坏的板子提出了索赔。",
+  "mnemonic": "克-雷姆"
  },
  {
   "name": "vision",
@@ -2838,7 +3115,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The vision system checks component position.",
-  "exampleTrans": "视觉系统检查元器件位置。"
+  "exampleTrans": "视觉系统检查元器件位置。",
+  "mnemonic": "'维-珍"
  },
  {
   "name": "reminder",
@@ -2848,7 +3126,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "This is a reminder about tomorrow's audit.",
-  "exampleTrans": "这是关于明天审核的提醒。"
+  "exampleTrans": "这是关于明天审核的提醒。",
+  "mnemonic": "瑞-'迈恩-德尔"
  },
  {
   "name": "contract",
@@ -2858,7 +3137,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The contract will be signed next week.",
-  "exampleTrans": "合同下周签署。"
+  "exampleTrans": "合同下周签署。",
+  "mnemonic": "'康-抓克特"
  },
  {
   "name": "copper",
@@ -2868,7 +3148,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Copper thickness is specified in the drawing.",
-  "exampleTrans": "图纸规定了铜厚。"
+  "exampleTrans": "图纸规定了铜厚。",
+  "mnemonic": "'卡-坡尔"
  },
  {
   "name": "schedule",
@@ -2879,7 +3160,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "The schedule may change if material arrives late.",
-  "exampleTrans": "如果物料迟到，日程可能变更。"
+  "exampleTrans": "如果物料迟到，日程可能变更。",
+  "mnemonic": "'斯-凯-久尔"
  },
  {
   "name": "tray",
@@ -2889,7 +3171,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Put the finished boards on the tray.",
-  "exampleTrans": "把做好的板子放在托盘上。"
+  "exampleTrans": "把做好的板子放在托盘上。",
+  "mnemonic": "垂"
  },
  {
   "name": "priority",
@@ -2899,7 +3182,8 @@
   "usphone": "",
   "ukphone": "",
   "example": "Quality is our top priority.",
-  "exampleTrans": "质量是我们的首要优先事项。"
+  "exampleTrans": "质量是我们的首要优先事项。",
+  "mnemonic": "普-赖-'奥-瑞-提"
  },
  {
   "name": "magazine",
@@ -2909,6 +3193,7 @@
   "usphone": "",
   "ukphone": "",
   "example": "Load the boards into the magazine before the oven.",
-  "exampleTrans": "进炉前把板子装进料架。"
+  "exampleTrans": "进炉前把板子装进料架。",
+  "mnemonic": "麦格-'贼恩"
  }
 ]
