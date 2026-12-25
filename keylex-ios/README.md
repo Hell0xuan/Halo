@@ -31,3 +31,4 @@ open Keylex.xcodeproj
 ```
 
 打开后在 Xcode 中选择开发团队（Signing & Capabilities）即可真机运行，或选择模拟器运行。
+
