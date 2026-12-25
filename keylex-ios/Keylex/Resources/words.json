@@ -1,0 +1,2914 @@
+[
+ {
+  "name": "material",
+  "trans": [
+   "n. 材料，原料，物料",
+   "adj. 物质的，实质性的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Could you send me the material list for the new project?",
+  "exampleTrans": "你能把新项目的材料清单发给我吗？"
+ },
+ {
+  "name": "transposition",
+  "trans": [
+   "n. 调换，换位，错位"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "There is a transposition of the cables in this prototype.",
+  "exampleTrans": "这个原型机里的线缆接反了/错位了。"
+ },
+ {
+  "name": "illustration",
+  "trans": [
+   "n. 说明，图解，插图"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The engineer provided a clear illustration of the workflow.",
+  "exampleTrans": "工程师对工作流程提供了清晰的图解说明。"
+ },
+ {
+  "name": "effect",
+  "trans": [
+   "n. 影响，效果，作用"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This change will have a positive effect on product reliability.",
+  "exampleTrans": "这个改变将对产品可靠性产生积极的影响。"
+ },
+ {
+  "name": "course",
+  "trans": [
+   "n. 课程，过程，进程，路线"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We encountered some issues during the course of the experiment.",
+  "exampleTrans": "在实验过程中我们遇到了一些问题。"
+ },
+ {
+  "name": "surface",
+  "trans": [
+   "n. 表面",
+   "adj. 表面的",
+   "v. 浮现，露面"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Make sure the surface of the device is clean before testing.",
+  "exampleTrans": "测试前请确保设备表面清洁。"
+ },
+ {
+  "name": "mount",
+  "trans": [
+   "v. 登上，增加；安装，固定，贴装",
+   "n. 支架，安装座"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please mount the sensor onto the fixture securely.",
+  "exampleTrans": "请将传感器牢固地安装在夹具上。"
+ },
+ {
+  "name": "technology",
+  "trans": [
+   "n. 技术，工艺"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We are adopting a new technology to improve yield.",
+  "exampleTrans": "我们正在采用一种新技术来提高良率。"
+ },
+ {
+  "name": "outside",
+  "trans": [
+   "adv./prep. 在外面",
+   "n. 外部",
+   "adj. 外部的，外面的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Let's have a quick meeting outside the lab.",
+  "exampleTrans": "我们在实验室外面开个简短的会吧。"
+ },
+ {
+  "name": "fabrication",
+  "trans": [
+   "n. 制造，加工；编造"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The fabrication process must follow the approved drawing.",
+  "exampleTrans": "制造过程必须遵循已批准的图纸。"
+ },
+ {
+  "name": "printed",
+  "trans": [
+   "adj. 印刷的，打印出来的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "I have already signed the printed document.",
+  "exampleTrans": "我已经在这份打印出的文件上签字了。"
+ },
+ {
+  "name": "circuit",
+  "trans": [
+   "n. 电路，线路，环道"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need to redesign the power circuit to prevent shorting.",
+  "exampleTrans": "我们需要重新设计电源电路以防止短路。"
+ },
+ {
+  "name": "board",
+  "trans": [
+   "n. 木板，板，董事会；电路板",
+   "v. 登机，上船"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The control board of this machine needs to be replaced.",
+  "exampleTrans": "这台机器的控制板需要更换。"
+ },
+ {
+  "name": "eighty",
+  "trans": [
+   "num. 八十"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Around eighty percent of the testing is already completed.",
+  "exampleTrans": "大约百分之八十的测试已经完成了。"
+ },
+ {
+  "name": "process",
+  "trans": [
+   "n. 过程，制程，流程",
+   "v. 处理"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The new assembly process is much faster and more stable.",
+  "exampleTrans": "新的组装流程更快也更稳定。"
+ },
+ {
+  "name": "component",
+  "trans": [
+   "n. 组成部分，零件，元件",
+   "adj. 组成的，构成的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This key component is currently out of stock.",
+  "exampleTrans": "这个关键零部件目前缺货。"
+ },
+ {
+  "name": "yield",
+  "trans": [
+   "n. 产量，收益；良率",
+   "v. 产出，产生；屈服，让步"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Our main focus this week is to improve the production yield.",
+  "exampleTrans": "本周我们的主要工作是提高生产良率。"
+ },
+ {
+  "name": "defect",
+  "trans": [
+   "n. 缺陷，缺点，瑕疵"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The QA team found a major defect in the latest batch.",
+  "exampleTrans": "质检团队在最新一批产品中发现了一个重大缺陷。"
+ },
+ {
+  "name": "executive",
+  "trans": [
+   "n. 主管，管理人员",
+   "adj. 执行的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The executive team will visit the factory tomorrow.",
+  "exampleTrans": "高管团队明天将来工厂参观。"
+ },
+ {
+  "name": "project",
+  "trans": [
+   "n. 项目，工程，计划",
+   "v. 预计，投射"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This project requires close coordination between engineering and production.",
+  "exampleTrans": "这个项目需要工程部门与生产部门密切协作。"
+ },
+ {
+  "name": "primary",
+  "trans": [
+   "adj. 主要的，初级的，首要的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Our primary goal is to resolve this issue by Friday.",
+  "exampleTrans": "我们的主要目标是在周五前解决这个问题。"
+ },
+ {
+  "name": "analyze",
+  "trans": [
+   "v. 分析，调查"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Let's analyze the test data to find the root cause.",
+  "exampleTrans": "让我们分析一下测试数据来寻找根本原因。"
+ },
+ {
+  "name": "solder",
+  "trans": [
+   "v. 焊接",
+   "n. 焊料"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Make sure to solder these wires carefully.",
+  "exampleTrans": "请务必小心地焊接这些导线。"
+ },
+ {
+  "name": "laser",
+  "trans": [
+   "n. 激光"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We use laser marking to track the products.",
+  "exampleTrans": "我们使用激光打标来追踪产品。"
+ },
+ {
+  "name": "reporter",
+  "trans": [
+   "n. 记者，报告员"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The reporter asked a few questions about our new product.",
+  "exampleTrans": "记者问了一些关于我们新产品的问题。"
+ },
+ {
+  "name": "installation",
+  "trans": [
+   "n. 安装，安装工程；装置"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the installation before powering on the equipment.",
+  "exampleTrans": "设备通电前请检查安装情况。"
+ },
+ {
+  "name": "instruction",
+  "trans": [
+   "n. 说明，指示，指导；操作指令"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Follow the work instruction before starting the assembly.",
+  "exampleTrans": "开始装配前请遵循作业指导书。"
+ },
+ {
+  "name": "classification",
+  "trans": [
+   "n. 分类，分级"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The defect classification is defined in the inspection standard.",
+  "exampleTrans": "缺陷分类在检验标准中有明确规定。"
+ },
+ {
+  "name": "description",
+  "trans": [
+   "n. 描述，说明"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please provide a detailed description of the issue.",
+  "exampleTrans": "请提供该问题的详细描述。"
+ },
+ {
+  "name": "operation",
+  "trans": [
+   "n. 操作，运行，作业；手术"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Stop the operation if an abnormal condition is detected.",
+  "exampleTrans": "如果检测到异常情况，请停止操作。"
+ },
+ {
+  "name": "laboratory",
+  "trans": [
+   "n. 实验室"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The samples were sent to the laboratory for analysis.",
+  "exampleTrans": "样品已送往实验室进行分析。"
+ },
+ {
+  "name": "relevant",
+  "trans": [
+   "adj. 相关的，有关的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please attach all relevant documents to the report.",
+  "exampleTrans": "请将所有相关文件附在报告中。"
+ },
+ {
+  "name": "documents",
+  "trans": [
+   "n. 文件"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "All quality documents must be reviewed before release.",
+  "exampleTrans": "所有质量文件在发布前都必须经过审核。"
+ },
+ {
+  "name": "available",
+  "trans": [
+   "adj. 可用的，可获得的；有空的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The latest drawing is available in the shared folder.",
+  "exampleTrans": "最新版图纸可在共享文件夹中获取。"
+ },
+ {
+  "name": "scope",
+  "trans": [
+   "n. 范围，眼界，余地；工作范围"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This inspection is outside the scope of the current procedure.",
+  "exampleTrans": "这项检验超出了当前程序的适用范围。"
+ },
+ {
+  "name": "delivery",
+  "trans": [
+   "n. 交付，递送"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The supplier confirmed the delivery date this morning.",
+  "exampleTrans": "供应商今天上午确认了交付日期。"
+ },
+ {
+  "name": "buffer",
+  "trans": [
+   "n. 缓冲，缓冲区",
+   "v. 缓冲"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Keep a small buffer of critical components in stock.",
+  "exampleTrans": "关键元件应保留少量缓冲库存。"
+ },
+ {
+  "name": "cosmetic",
+  "trans": [
+   "adj. 化妆的，装饰性的；外观的",
+   "n. 化妆品"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This scratch is considered a cosmetic defect.",
+  "exampleTrans": "这道划痕被判定为外观缺陷。"
+ },
+ {
+  "name": "inspection",
+  "trans": [
+   "n. 检查，检验"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The final inspection must be completed before shipment.",
+  "exampleTrans": "出货前必须完成最终检验。"
+ },
+ {
+  "name": "cable",
+  "trans": [
+   "n. 电缆，缆绳，有线电视；线缆"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the cable routing before closing the enclosure.",
+  "exampleTrans": "关闭外壳前请检查线缆走向。"
+ },
+ {
+  "name": "connectors",
+  "trans": [
+   "n. 连接器"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Make sure all connectors are fully seated.",
+  "exampleTrans": "请确保所有连接器都已完全插到位。"
+ },
+ {
+  "name": "illustrated",
+  "trans": [
+   "adj. 图示的，有插图的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The illustrated guide shows the correct assembly sequence.",
+  "exampleTrans": "图示指南展示了正确的装配顺序。"
+ },
+ {
+  "name": "revision",
+  "trans": [
+   "n. 修订，修改，复习；版本"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please confirm that you are using the latest revision of the drawing.",
+  "exampleTrans": "请确认你使用的是图纸的最新版本。"
+ },
+ {
+  "name": "manufacturer",
+  "trans": [
+   "n. 制造商，生产商"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The manufacturer provided an updated specification.",
+  "exampleTrans": "制造商提供了更新后的规格文件。"
+ },
+ {
+  "name": "existing",
+  "trans": [
+   "adj. 现有的，当前的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The new fixture can be used with the existing process.",
+  "exampleTrans": "新夹具可以与现有工艺配合使用。"
+ },
+ {
+  "name": "additional",
+  "trans": [
+   "adj. 额外的，附加的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Additional testing is required before release.",
+  "exampleTrans": "发布前还需要进行额外测试。"
+ },
+ {
+  "name": "separate",
+  "trans": [
+   "adj. 分开的，单独的",
+   "v. 分离，区分"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Store rejected parts in a separate area.",
+  "exampleTrans": "请将不合格品存放在单独区域。"
+ },
+ {
+  "name": "distance",
+  "trans": [
+   "n. 距离，远方；间距",
+   "v. 疏远，拉开距离"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Measure the distance between the two mounting holes.",
+  "exampleTrans": "测量两个安装孔之间的距离。"
+ },
+ {
+  "name": "focus",
+  "trans": [
+   "n. 重点，焦点",
+   "v. 聚焦，集中"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Our main focus is to reduce process variation.",
+  "exampleTrans": "我们的重点是减少制程波动。"
+ },
+ {
+  "name": "serial",
+  "trans": [
+   "adj. 序列的，连续的",
+   "n. 连续系列"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Record the serial number before shipment.",
+  "exampleTrans": "出货前请记录序列号。"
+ },
+ {
+  "name": "barcode",
+  "trans": [
+   "n. 条形码"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Scan the barcode to retrieve the product information.",
+  "exampleTrans": "扫描条形码以获取产品信息。"
+ },
+ {
+  "name": "specifications",
+  "trans": [
+   "n. 规格，规范"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The dimensions must meet the customer specifications.",
+  "exampleTrans": "尺寸必须符合客户规格要求。"
+ },
+ {
+  "name": "character",
+  "trans": [
+   "n. 性格，人物，角色，特征；字符"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The barcode contains twelve characters.",
+  "exampleTrans": "这个条形码包含十二个字符。"
+ },
+ {
+  "name": "supplier",
+  "trans": [
+   "n. 供应商"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The supplier must submit the inspection report with the shipment.",
+  "exampleTrans": "供应商必须随货提交检验报告。"
+ },
+ {
+  "name": "industrial",
+  "trans": [
+   "adj. 工业的，产业的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This equipment is designed for industrial use.",
+  "exampleTrans": "该设备为工业用途设计。"
+ },
+ {
+  "name": "metrology",
+  "trans": [
+   "n. 计量，计量学"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The gauge was sent to the metrology lab for calibration.",
+  "exampleTrans": "量具已送到计量实验室进行校准。"
+ },
+ {
+  "name": "wire",
+  "trans": [
+   "n. 电线，导线",
+   "v. 接线"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check each wire for damage before crimping.",
+  "exampleTrans": "压接前检查每根导线是否有损伤。"
+ },
+ {
+  "name": "dimension",
+  "trans": [
+   "n. 尺寸，维度，方面"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This dimension is critical to the fit of the assembly.",
+  "exampleTrans": "这个尺寸对组件的装配配合非常关键。"
+ },
+ {
+  "name": "according",
+  "trans": [
+   "phr. 按照，根据"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The product was inspected according to the approved procedure.",
+  "exampleTrans": "该产品按照已批准的程序进行了检验。"
+ },
+ {
+  "name": "further",
+  "trans": [
+   "adj./adv. 进一步的，更多的；更远地",
+   "v. 促进，推动"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Further analysis is needed to determine the root cause.",
+  "exampleTrans": "还需要进一步分析以确定根本原因。"
+ },
+ {
+  "name": "document",
+  "trans": [
+   "n. 文件",
+   "v. 记录，记载"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Document every change made to the process.",
+  "exampleTrans": "记录对工艺所做的每一项更改。"
+ },
+ {
+  "name": "assessment",
+  "trans": [
+   "n. 评估，评价"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "A risk assessment is required before the process change.",
+  "exampleTrans": "工艺变更前需要进行风险评估。"
+ },
+ {
+  "name": "guideline",
+  "trans": [
+   "n. 指南，指导原则"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Use this guideline when reviewing cosmetic defects.",
+  "exampleTrans": "审核外观缺陷时请参考本指南。"
+ },
+ {
+  "name": "expectation",
+  "trans": [
+   "n. 预期，期望"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The test result did not meet our expectation.",
+  "exampleTrans": "测试结果没有达到我们的预期。"
+ },
+ {
+  "name": "structure",
+  "trans": [
+   "n. 结构，构造",
+   "v. 组织，安排"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The report structure should be clear and consistent.",
+  "exampleTrans": "报告结构应当清晰且一致。"
+ },
+ {
+  "name": "necessary",
+  "trans": [
+   "adj. 必要的，必需的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Replace the component only when necessary.",
+  "exampleTrans": "仅在必要时更换该元件。"
+ },
+ {
+  "name": "coverage",
+  "trans": [
+   "n. 覆盖范围，新闻报道，保险范围；覆盖率"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The inspection coverage was increased for the critical area.",
+  "exampleTrans": "关键区域的检验覆盖率已提高。"
+ },
+ {
+  "name": "parameter",
+  "trans": [
+   "n. 参数"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Do not change this parameter without approval.",
+  "exampleTrans": "未经批准不要更改此参数。"
+ },
+ {
+  "name": "assembly",
+  "trans": [
+   "n. 集会，装配，组装；组件"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The assembly must pass the functional test.",
+  "exampleTrans": "该组件必须通过功能测试。"
+ },
+ {
+  "name": "consigned",
+  "trans": [
+   "adj. 寄售的，委托的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Consigned material must be stored separately from company-owned stock.",
+  "exampleTrans": "寄售物料必须与公司自有库存分开存放。"
+ },
+ {
+  "name": "indirect",
+  "trans": [
+   "adj. 间接的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The process change may have an indirect effect on yield.",
+  "exampleTrans": "该工艺变更可能会间接影响良率。"
+ },
+ {
+  "name": "equipment",
+  "trans": [
+   "n. 设备（不可数名词）"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The equipment must be calibrated before use.",
+  "exampleTrans": "设备使用前必须完成校准。"
+ },
+ {
+  "name": "flowchart",
+  "trans": [
+   "n. 流程图"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The flowchart shows each step of the manufacturing process.",
+  "exampleTrans": "该流程图展示了制造过程的每个步骤。"
+ },
+ {
+  "name": "summary",
+  "trans": [
+   "n. 总结，概要",
+   "adj. 简略的，概括的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please add a short summary at the end of the report.",
+  "exampleTrans": "请在报告末尾添加简短总结。"
+ },
+ {
+  "name": "manufacturing",
+  "trans": [
+   "n. 制造，制造业",
+   "adj. 制造的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The manufacturing process was updated last week.",
+  "exampleTrans": "制造工艺已于上周更新。"
+ },
+ {
+  "name": "overview",
+  "trans": [
+   "n. 概述，总览"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This section provides an overview of the inspection process.",
+  "exampleTrans": "本节概述了检验流程。"
+ },
+ {
+  "name": "conclusion",
+  "trans": [
+   "n. 结论，结束，结尾"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The conclusion should be supported by the test data.",
+  "exampleTrans": "结论应由测试数据支持。"
+ },
+ {
+  "name": "attachment",
+  "trans": [
+   "n. 附件，附加装置，依恋"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "See the attachment for the detailed inspection results.",
+  "exampleTrans": "详细检验结果请参见附件。"
+ },
+ {
+  "name": "mass",
+  "trans": [
+   "n. 大量，群众；质量",
+   "adj. 大规模的，大众的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The mass of the component is measured in grams.",
+  "exampleTrans": "该元件的质量以克为单位测量。"
+ },
+ {
+  "name": "production",
+  "trans": [
+   "n. 生产，产量"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Production will resume after the issue is resolved.",
+  "exampleTrans": "问题解决后将恢复生产。"
+ },
+ {
+  "name": "employee",
+  "trans": [
+   "n. 员工，雇员"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Every employee must follow the safety procedure.",
+  "exampleTrans": "每位员工都必须遵守安全程序。"
+ },
+ {
+  "name": "confirms",
+  "trans": [
+   "v. 确认，证实"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The test report confirms that the issue has been resolved.",
+  "exampleTrans": "测试报告确认该问题已经解决。"
+ },
+ {
+  "name": "implement",
+  "trans": [
+   "v. 实施，执行，贯彻",
+   "n. 工具，器具"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We will implement the corrective action next week.",
+  "exampleTrans": "我们将在下周实施纠正措施。"
+ },
+ {
+  "name": "verify",
+  "trans": [
+   "v. 验证，核实"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Verify the measurement before recording the result.",
+  "exampleTrans": "记录结果前请核实测量值。"
+ },
+ {
+  "name": "effectiveness",
+  "trans": [
+   "n. 有效性，效果"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need to verify the effectiveness of the corrective action.",
+  "exampleTrans": "我们需要验证纠正措施的有效性。"
+ },
+ {
+  "name": "procedure",
+  "trans": [
+   "n. 程序，流程，步骤"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Follow the approved procedure during the inspection.",
+  "exampleTrans": "检验过程中请遵循已批准的程序。"
+ },
+ {
+  "name": "approved",
+  "trans": [
+   "adj. 批准的，认可的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The new procedure has been approved by the quality manager.",
+  "exampleTrans": "新程序已获得质量经理的批准。"
+ },
+ {
+  "name": "employees",
+  "trans": [
+   "n. 员工"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "All employees must wear ESD wrist straps in the workshop.",
+  "exampleTrans": "所有员工在车间内都必须佩戴防静电手环。"
+ },
+ {
+  "name": "aerospace",
+  "trans": [
+   "adj. 航空航天的",
+   "n. 航空航天工业"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This product is used in aerospace applications with strict quality requirements.",
+  "exampleTrans": "该产品用于航空航天领域，质量要求非常严格。"
+ },
+ {
+  "name": "review",
+  "trans": [
+   "v. 审查，回顾，复习，评论",
+   "n. 审查，评审，回顾，评论"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please review the drawing carefully before starting production.",
+  "exampleTrans": "开始生产前请仔细审查图纸。"
+ },
+ {
+  "name": "traceability",
+  "trans": [
+   "n. 可追溯性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Good traceability helps us find the root cause when a defect occurs.",
+  "exampleTrans": "良好的可追溯性有助于我们在出现缺陷时找到根本原因。"
+ },
+ {
+  "name": "produced",
+  "trans": [
+   "v. 生产，制造；引起"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The factory produced five hundred boards yesterday.",
+  "exampleTrans": "工厂昨天生产了五百块板。"
+ },
+ {
+  "name": "calibration",
+  "trans": [
+   "n. 校准，标定"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Regular calibration ensures the accuracy of the equipment.",
+  "exampleTrans": "定期校准可确保设备的准确性。"
+ },
+ {
+  "name": "tolerance",
+  "trans": [
+   "n. 容忍，宽容；公差"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The part was rejected because it exceeded the mechanical tolerance.",
+  "exampleTrans": "该零件因超出机械公差而被拒收。"
+ },
+ {
+  "name": "compliant",
+  "trans": [
+   "adj. 顺从的，符合规定的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "All products must be strictly compliant with safety standards.",
+  "exampleTrans": "所有产品必须严格符合安全标准。"
+ },
+ {
+  "name": "validate",
+  "trans": [
+   "v. 验证，证实，使生效"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need to validate the test results before mass production.",
+  "exampleTrans": "我们需要在量产前验证测试结果。"
+ },
+ {
+  "name": "prototype",
+  "trans": [
+   "n. 原型，样机",
+   "v. 制作原型"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The first prototype failed the thermal cycle test.",
+  "exampleTrans": "第一个原型机未能通过热循环测试。"
+ },
+ {
+  "name": "schematic",
+  "trans": [
+   "adj. 示意图的",
+   "n. 原理图"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please review the circuit schematic before routing the PCB.",
+  "exampleTrans": "在进行PCB走线前，请复查电路原理图。"
+ },
+ {
+  "name": "clearance",
+  "trans": [
+   "n. 清除，间隙；许可"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Ensure there is enough clearance between the components.",
+  "exampleTrans": "确保元件之间有足够的间隙。"
+ },
+ {
+  "name": "inventory",
+  "trans": [
+   "n. 库存，存货，清单",
+   "v. 盘点，编目"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We do a physical inventory check at the end of each month.",
+  "exampleTrans": "我们每个月底都会进行实地库存盘点。"
+ },
+ {
+  "name": "shortage",
+  "trans": [
+   "n. 短缺，不足"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The chip shortage has delayed our project schedule.",
+  "exampleTrans": "芯片短缺拖延了我们的项目进度。"
+ },
+ {
+  "name": "compliance",
+  "trans": [
+   "n. 遵守，合规"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The factory was audited for environmental compliance.",
+  "exampleTrans": "该工厂接受了环保合规性审计。"
+ },
+ {
+  "name": "deviation",
+  "trans": [
+   "n. 偏差，背离"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Any deviation from the standard process must be reported.",
+  "exampleTrans": "任何偏离标准流程的情况都必须报告。"
+ },
+ {
+  "name": "warranty",
+  "trans": [
+   "n. 保修，保证，保修单"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The new equipment comes with a two-year warranty.",
+  "exampleTrans": "新设备附带两年的保修期。"
+ },
+ {
+  "name": "implementation",
+  "trans": [
+   "n. 实施，落实"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The implementation of the new policy will start next week.",
+  "exampleTrans": "新政策的实施将从下周开始。"
+ },
+ {
+  "name": "optimization",
+  "trans": [
+   "n. 优化，最佳化"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Process optimization has significantly increased our yield.",
+  "exampleTrans": "流程优化显著提高了我们的良率。"
+ },
+ {
+  "name": "algorithm",
+  "trans": [
+   "n. 算法"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The inspection machine uses a complex algorithm to detect flaws.",
+  "exampleTrans": "检测机使用复杂的算法来发现瑕疵。"
+ },
+ {
+  "name": "baseline",
+  "trans": [
+   "n. 基线，基准",
+   "adj. 基准的，基线的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We use the previous quarter's data as a baseline.",
+  "exampleTrans": "我们使用上一季度的数据作为基准。"
+ },
+ {
+  "name": "benchmark",
+  "trans": [
+   "n. 基准，标杆，标准",
+   "v. 测评，对标"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This product sets a new benchmark for industry quality.",
+  "exampleTrans": "该产品为行业质量树立了新基准。"
+ },
+ {
+  "name": "logistics",
+  "trans": [
+   "n. 物流，后勤"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The logistics team is tracking the delayed shipment.",
+  "exampleTrans": "物流团队正在追踪延迟的货物。"
+ },
+ {
+  "name": "procurement",
+  "trans": [
+   "n. 采购"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The procurement department is negotiating with new suppliers.",
+  "exampleTrans": "采购部正在与新供应商谈判。"
+ },
+ {
+  "name": "packaging",
+  "trans": [
+   "n. 包装，包装材料；封装"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "ESD packaging is required for all electronic components.",
+  "exampleTrans": "所有电子元件都必须使用防静电包装。"
+ },
+ {
+  "name": "terminal",
+  "trans": [
+   "n. 终点站，航站楼，终端；端子",
+   "adj. 末端的，终点的，晚期的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please check if the wire is securely crimped to the terminal.",
+  "exampleTrans": "请检查导线是否牢固压接在端子上。"
+ },
+ {
+  "name": "resistance",
+  "trans": [
+   "n. 阻力，抵抗；电阻"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Measure the resistance to ensure it is within specification.",
+  "exampleTrans": "测量电阻以确保其在规格范围内。"
+ },
+ {
+  "name": "voltage",
+  "trans": [
+   "n. 电压"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The operating voltage of this board is 5 volts.",
+  "exampleTrans": "这块板的工作电压是5伏特。"
+ },
+ {
+  "name": "frequency",
+  "trans": [
+   "n. 频率，发生率"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The testing frequency has been increased to once per hour.",
+  "exampleTrans": "测试频率已增加到每小时一次。"
+ },
+ {
+  "name": "static",
+  "trans": [
+   "adj. 静态的",
+   "n. 静电"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Static electricity can damage sensitive electronic parts.",
+  "exampleTrans": "静电会损坏敏感的电子零件。"
+ },
+ {
+  "name": "shielding",
+  "trans": [
+   "n. 屏蔽，防护罩"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The EMI shielding prevents interference from other devices.",
+  "exampleTrans": "电磁干扰屏蔽可防止其他设备的干扰。"
+ },
+ {
+  "name": "ground",
+  "trans": [
+   "n. 地面，场地，理由；接地",
+   "v. 搁浅，禁足；使接地"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Make sure the equipment has a solid ground connection.",
+  "exampleTrans": "确保设备有良好的接地连接。"
+ },
+ {
+  "name": "debug",
+  "trans": [
+   "v. 调试，排除故障"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The software engineer is trying to debug the control program.",
+  "exampleTrans": "软件工程师正在努力调试控制程序。"
+ },
+ {
+  "name": "integration",
+  "trans": [
+   "n. 集成，整合"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "System integration is the most challenging phase of the project.",
+  "exampleTrans": "系统集成是项目中最具挑战性的阶段。"
+ },
+ {
+  "name": "interface",
+  "trans": [
+   "n. 界面，接口",
+   "v. 连接，对接"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The user interface needs to be more intuitive.",
+  "exampleTrans": "用户界面需要更加直观。"
+ },
+ {
+  "name": "firmware",
+  "trans": [
+   "n. 固件"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need to update the firmware to fix this bug.",
+  "exampleTrans": "我们需要更新固件来修复这个错误。"
+ },
+ {
+  "name": "hardware",
+  "trans": [
+   "n. 五金器具；硬件"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Hardware upgrades will improve the machine's processing speed.",
+  "exampleTrans": "硬件升级将提高机器的处理速度。"
+ },
+ {
+  "name": "software",
+  "trans": [
+   "n. 软件"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The software controls the precise movement of the robotic arm.",
+  "exampleTrans": "该软件控制着机械臂的精确移动。"
+ },
+ {
+  "name": "configuration",
+  "trans": [
+   "n. 配置，结构"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the system configuration before running the test.",
+  "exampleTrans": "运行测试前请检查系统配置。"
+ },
+ {
+  "name": "execution",
+  "trans": [
+   "n. 执行，实行"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Flawless execution is essential for meeting the deadline.",
+  "exampleTrans": "无瑕疵的执行对于赶上截止日期至关重要。"
+ },
+ {
+  "name": "mandatory",
+  "trans": [
+   "adj. 强制的，义务的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Safety training is mandatory for all new operators.",
+  "exampleTrans": "所有新操作员都必须接受强制性的安全培训。"
+ },
+ {
+  "name": "precaution",
+  "trans": [
+   "n. 预防，防备，预防措施"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Take every necessary precaution when handling hazardous chemicals.",
+  "exampleTrans": "处理危险化学品时要采取一切必要的预防措施。"
+ },
+ {
+  "name": "maintenance",
+  "trans": [
+   "n. 维护，保养"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Routine maintenance prevents unexpected machine downtime.",
+  "exampleTrans": "日常维护可防止意外的机器停机。"
+ },
+ {
+  "name": "reliable",
+  "trans": [
+   "adj. 可靠的，可信赖的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need a more reliable supplier for these critical parts.",
+  "exampleTrans": "我们需要一个更可靠的关键零件供应商。"
+ },
+ {
+  "name": "stability",
+  "trans": [
+   "n. 稳定性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The thermal test proved the stability of the new material.",
+  "exampleTrans": "热测试证明了新材料的稳定性。"
+ },
+ {
+  "name": "efficiency",
+  "trans": [
+   "n. 效率"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The new automated line has doubled our production efficiency.",
+  "exampleTrans": "新的自动化生产线使我们的生产效率翻了一番。"
+ },
+ {
+  "name": "productivity",
+  "trans": [
+   "n. 生产力，生产率"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The management is looking for ways to boost productivity.",
+  "exampleTrans": "管理层正在寻找提高生产力的方法。"
+ },
+ {
+  "name": "throughput",
+  "trans": [
+   "n. 吞吐量，生产能力"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The maximum throughput of this machine is 500 units per hour.",
+  "exampleTrans": "这台机器的最大产能是每小时500件。"
+ },
+ {
+  "name": "automation",
+  "trans": [
+   "n. 自动化"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Automation reduces labor costs and human error.",
+  "exampleTrans": "自动化降低了人工成本和人为错误。"
+ },
+ {
+  "name": "robotics",
+  "trans": [
+   "n. 机器人学，机器人技术"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Robotics is playing a bigger role in modern manufacturing.",
+  "exampleTrans": "机器人技术在现代制造业中扮演着越来越重要的角色。"
+ },
+ {
+  "name": "hazardous",
+  "trans": [
+   "adj. 危险的，有害的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please dispose of the hazardous waste properly.",
+  "exampleTrans": "请妥善处理危险废弃物。"
+ },
+ {
+  "name": "environment",
+  "trans": [
+   "n. 环境"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We are committed to protecting the environment.",
+  "exampleTrans": "我们致力于保护环境。"
+ },
+ {
+  "name": "sustainable",
+  "trans": [
+   "adj. 可持续的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The company is switching to sustainable energy sources.",
+  "exampleTrans": "公司正在转向使用可持续能源。"
+ },
+ {
+  "name": "paste",
+  "trans": [
+   "n. 糊状物，膏；锡膏",
+   "v. 粘贴"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the paste volume before starting the SMT print run.",
+  "exampleTrans": "开始 SMT 印刷前请检查锡膏量。"
+ },
+ {
+  "name": "coating",
+  "trans": [
+   "n. 涂层，涂覆",
+   "v. 涂覆"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The coating protects the PCB from moisture and dust.",
+  "exampleTrans": "涂层可以保护 PCB 不受潮气和灰尘的影响。"
+ },
+ {
+  "name": "repair",
+  "trans": [
+   "v. 维修，修理",
+   "n. 维修"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Send the faulty fixture to the maintenance team for repair.",
+  "exampleTrans": "请把故障夹具送到维修组进行维修。"
+ },
+ {
+  "name": "qualify",
+  "trans": [
+   "v. 使合格，认证；取得资格"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The new supplier must be qualified before we place an order.",
+  "exampleTrans": "新供应商在下单前必须通过认证。"
+ },
+ {
+  "name": "audit",
+  "trans": [
+   "v. 审核，审计",
+   "n. 审核"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The customer will audit our factory next month.",
+  "exampleTrans": "客户下个月将对我们工厂进行审核。"
+ },
+ {
+  "name": "forwarded",
+  "trans": [
+   "v. 转发"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The updated drawing has been forwarded to the production team.",
+  "exampleTrans": "更新后的图纸已转发给生产团队。"
+ },
+ {
+  "name": "focus",
+  "trans": [
+   "v. 关注，集中",
+   "n. 关注点，焦点"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We should focus on the soldering defect first.",
+  "exampleTrans": "我们应该先关注焊接缺陷。"
+ },
+ {
+  "name": "fixture",
+  "trans": [
+   "n. 固定装置，夹具，治具"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please check the fixture before starting the SMT line.",
+  "exampleTrans": "开始 SMT 产线前请先检查夹具。"
+ },
+ {
+  "name": "escalate",
+  "trans": [
+   "v. 升级，加剧；上报"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "If the defect repeats, escalate it to the PE team immediately.",
+  "exampleTrans": "如果缺陷重复出现，请立即升级上报给 PE 团队。"
+ },
+ {
+  "name": "conformance",
+  "trans": [
+   "n. 符合，一致，顺应"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need to verify the conformance of this batch to the customer standard.",
+  "exampleTrans": "我们需要核查这批产品是否符合客户标准。"
+ },
+ {
+  "name": "rework",
+  "trans": [
+   "v./n. 返工，返修"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "These boards need rework because of a soldering defect.",
+  "exampleTrans": "这些板子因为焊接缺陷需要返工。"
+ },
+ {
+  "name": "scrap",
+  "trans": [
+   "n. 废料，碎片",
+   "v. 报废"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Scrap the boards that cannot be repaired.",
+  "exampleTrans": "无法修复的板子要报废处理。"
+ },
+ {
+  "name": "stencil",
+  "trans": [
+   "n. 模板；钢网",
+   "v. 用模板印制"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please clean the stencil before the next SMT print run.",
+  "exampleTrans": "下一次 SMT 印刷前请先清洁钢网。"
+ },
+ {
+  "name": "reflow",
+  "trans": [
+   "n./v. 回流；回流焊"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The boards go through the reflow oven after component placement.",
+  "exampleTrans": "元器件贴装完成后，板子要经过回流焊炉。"
+ },
+ {
+  "name": "feeder",
+  "trans": [
+   "n. 喂食器，送料器；供料器"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the feeder setup before starting the SMT line.",
+  "exampleTrans": "启动 SMT 产线前请检查供料器的设置。"
+ },
+ {
+  "name": "torque",
+  "trans": [
+   "n. 扭矩，转矩",
+   "v. 施加扭矩，拧紧"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Use a torque screwdriver to tighten the screws to the specified value.",
+  "exampleTrans": "请用扭矩螺丝刀把螺丝拧紧到规定值。"
+ },
+ {
+  "name": "streamline",
+  "trans": [
+   "v. 简化，精简，使高效"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We streamlined the handover process to reduce waiting time on the line.",
+  "exampleTrans": "我们简化了交接流程，以减少产线上的等待时间。"
+ },
+ {
+  "name": "discrepancy",
+  "trans": [
+   "n. 差异，不符，不一致"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Report any discrepancy between the BOM and the actual materials immediately.",
+  "exampleTrans": "发现 BOM 与实际物料有任何不符，请立即上报。"
+ },
+ {
+  "name": "robust",
+  "trans": [
+   "adj. 稳健的，坚固的，强健的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "A robust process keeps quality stable even when operators change shifts.",
+  "exampleTrans": "稳健的工艺即使在操作员换班时也能保持质量稳定。"
+ },
+ {
+  "name": "sampling",
+  "trans": [
+   "n. 抽样，取样，采样"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We do sampling inspection on every incoming batch of components.",
+  "exampleTrans": "我们对每批来料元器件都做抽样检验。"
+ },
+ {
+  "name": "placement",
+  "trans": [
+   "n. 放置，定位；贴装"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the component placement before the boards enter the reflow oven.",
+  "exampleTrans": "板子进入回流焊炉前，请检查元器件的贴装位置。"
+ },
+ {
+  "name": "align",
+  "trans": [
+   "v. 对准，对齐，使一致"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Align the PCB with the fixture before tightening the screws.",
+  "exampleTrans": "拧紧螺丝前，请先把 PCB 与夹具对准。"
+ },
+ {
+  "name": "nozzle",
+  "trans": [
+   "n. 喷嘴，吸嘴"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Replace the nozzle if the placement machine keeps dropping components.",
+  "exampleTrans": "如果贴片机总是掉件，请更换吸嘴。"
+ },
+ {
+  "name": "preventive",
+  "trans": [
+   "adj. 预防性的，防范的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Preventive maintenance keeps the SMT line running without sudden stops.",
+  "exampleTrans": "预防性维护能让 SMT 产线持续运转，避免突然停机。"
+ },
+ {
+  "name": "segregate",
+  "trans": [
+   "v. 隔离，分开存放"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Segregate the defective boards from the good ones immediately.",
+  "exampleTrans": "请立即把不良板与良品分开隔离存放。"
+ },
+ {
+  "name": "solderability",
+  "trans": [
+   "n. 可焊性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Poor solderability of the component leads caused cold solder joints on the boards.",
+  "exampleTrans": "元器件引脚可焊性差，导致板子上出现了冷焊点。"
+ },
+ {
+  "name": "expedite",
+  "trans": [
+   "v. 加快，催促"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please expedite this urgent order — the customer needs the boards by Friday.",
+  "exampleTrans": "请加快处理这批加急订单——客户周五就要拿到板子。"
+ },
+ {
+  "name": "conformal",
+  "trans": [
+   "adj. 保形的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Apply a conformal coating to protect the PCB from moisture in the workshop.",
+  "exampleTrans": "给 PCB 涂覆一层三防漆，防止车间潮气侵蚀。"
+ },
+ {
+  "name": "bottleneck",
+  "trans": [
+   "n. 瓶颈，制约环节"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The reflow oven is the bottleneck of our SMT line during peak production.",
+  "exampleTrans": "生产高峰期，回流焊炉是我们 SMT 产线的瓶颈环节。"
+ },
+ {
+  "name": "rectify",
+  "trans": [
+   "v. 纠正，改正；整改"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We must rectify the process issue before the next production run starts.",
+  "exampleTrans": "下一批生产开始前，我们必须先整改这个工艺问题。"
+ },
+ {
+  "name": "dispense",
+  "trans": [
+   "v. 分配，分发，免除；点胶"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Use the dispenser to dispense the adhesive evenly before mounting the components.",
+  "exampleTrans": "贴装元器件之前，先用点胶机把胶水均匀地点好。"
+ },
+ {
+  "name": "adhesive",
+  "trans": [
+   "n. 粘合剂，胶粘剂",
+   "adj. 有粘性的，带胶的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the adhesive strength before the boards go into the reflow oven.",
+  "exampleTrans": "板子进回流焊炉之前，先检查胶水的粘合强度。"
+ },
+ {
+  "name": "consistency",
+  "trans": [
+   "n. 一致性，连贯性，稠度"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Good process consistency keeps the defect rate low across different shifts.",
+  "exampleTrans": "良好的工艺一致性让不同班次的不良率都保持在低位。"
+ },
+ {
+  "name": "intermittent",
+  "trans": [
+   "adj. 间歇性的，断断续续的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "An intermittent fault is hard to catch because it only appears from time to time.",
+  "exampleTrans": "间歇性故障很难抓，因为它只是时有时无地出现。"
+ },
+ {
+  "name": "uptime",
+  "trans": [
+   "n. 正常运行时间"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Keeping machine uptime high is key to meeting this week’s production plan.",
+  "exampleTrans": "保持设备长时间正常运行是完成本周生产计划的关键。"
+ },
+ {
+  "name": "nonconformity",
+  "trans": [
+   "n. 不合格，不符合项"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The auditor raised a nonconformity because the solder paste thickness was out of specification.",
+  "exampleTrans": "审核员开出了一项不符合项，因为锡膏厚度超出了规格要求。"
+ },
+ {
+  "name": "squeegee",
+  "trans": [
+   "n. 刮刀（锡膏印刷用）"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the squeegee pressure and angle before starting the stencil printing run.",
+  "exampleTrans": "开始钢网印刷前，请检查刮刀的压力和角度。"
+ },
+ {
+  "name": "gauge",
+  "trans": [
+   "n. 量具，仪表",
+   "v. 测量，评估"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Use a feeler gauge to check the gap between the placement nozzle and the PCB.",
+  "exampleTrans": "用塞尺检查贴装吸嘴与 PCB 之间的间隙。"
+ },
+ {
+  "name": "jig",
+  "trans": [
+   "n. 夹具，治具"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Put the board into the test jig before running the functional test.",
+  "exampleTrans": "运行功能测试前，请把电路板放入测试治具。"
+ },
+ {
+  "name": "concession",
+  "trans": [
+   "n. 让步，特许；让步接收"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We requested a concession from the customer for the parts with slight color variation.",
+  "exampleTrans": "针对颜色略有差异的这批零件，我们向客户申请了让步接收。"
+ },
+ {
+  "name": "flux",
+  "trans": [
+   "n. 流动，不断变化；通量，助焊剂"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Apply flux evenly on the pads before soldering the QFP by hand.",
+  "exampleTrans": "手工焊接 QFP 之前，请在焊盘上均匀涂抹助焊剂。"
+ },
+ {
+  "name": "changeover",
+  "trans": [
+   "n. 转换，换型；换线"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The changeover to the new product takes about forty minutes, including feeder setup.",
+  "exampleTrans": "换线到新产品大约需要四十分钟，包括供料器的准备。"
+ },
+ {
+  "name": "kitting",
+  "trans": [
+   "n. 配料，备料"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Kitting must be finished before the shift starts so the line does not wait for parts.",
+  "exampleTrans": "备料必须在班前完成，以免产线等料。"
+ },
+ {
+  "name": "moisture",
+  "trans": [
+   "n. 湿气，潮气，水分"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Store moisture-sensitive components in the dry cabinet below ten percent humidity.",
+  "exampleTrans": "潮敏元器件应存放在湿度低于百分之十的防潮柜中。"
+ },
+ {
+  "name": "first article",
+  "trans": [
+   "n. 首件（首件产品）"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The first article passed inspection, so mass production can start.",
+  "exampleTrans": "首件检验通过，可以开始批量生产了。"
+ },
+ {
+  "name": "tombstoning",
+  "trans": [
+   "n. 立碑缺陷，竖立"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Tombstoning often happens when the two ends of a small chip heat up unevenly during reflow.",
+  "exampleTrans": "小贴片两端在回流焊时受热不均，经常会出现立碑缺陷。"
+ },
+ {
+  "name": "bridging",
+  "trans": [
+   "n. 桥接，桥连"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check for bridging between the fine-pitch QFP pins after soldering.",
+  "exampleTrans": "焊接后请检查细间距 QFP 引脚之间是否有桥连。"
+ },
+ {
+  "name": "voiding",
+  "trans": [
+   "n. 排空；空洞缺陷"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Excessive voiding in the solder joint can weaken the connection and cause failure.",
+  "exampleTrans": "焊点中过多的空洞会削弱连接强度，导致失效。"
+ },
+ {
+  "name": "workmanship",
+  "trans": [
+   "n. 做工，工艺质量"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Good workmanship is essential for passing the customer audit.",
+  "exampleTrans": "良好的做工对通过客户审核至关重要。"
+ },
+ {
+  "name": "wettability",
+  "trans": [
+   "n. 润湿性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Poor wettability of the pad can lead to weak solder joints.",
+  "exampleTrans": "焊盘润湿性差会导致焊点强度不足。"
+ },
+ {
+  "name": "delamination",
+  "trans": [
+   "n. 分层，分层缺陷"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Delamination of the PCB substrate can occur after repeated thermal stress.",
+  "exampleTrans": "PCB 基材在反复热应力后可能会出现分层。"
+ },
+ {
+  "name": "outgassing",
+  "trans": [
+   "n. 释气，放气"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Outgassing from the adhesive during curing can create voids in the solder joint.",
+  "exampleTrans": "胶粘剂在固化过程中的释气会在焊点中形成空洞。"
+ },
+ {
+  "name": "underfill",
+  "trans": [
+   "n. 底部填充胶"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Underfill is applied beneath the BGA to improve mechanical reliability.",
+  "exampleTrans": "BGA 底部会填充底部填充胶以提高机械可靠性。"
+ },
+ {
+  "name": "oxidation",
+  "trans": [
+   "n. 氧化"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Oxidation on the copper pad surface can reduce solderability.",
+  "exampleTrans": "铜焊盘表面的氧化会降低可焊性。"
+ },
+ {
+  "name": "misalignment",
+  "trans": [
+   "n. 错位，未对准"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Component misalignment detected by the AOI must be corrected before reflow.",
+  "exampleTrans": "AOI 检测到的元器件错位必须在回流焊前纠正。"
+ },
+ {
+  "name": "fiducial",
+  "trans": [
+   "n. 基准标记",
+   "adj. 基准的，参考的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The placement machine aligns the board by its fiducials before mounting components.",
+  "exampleTrans": "贴片机在贴装元器件前，先靠基准标记对准板子的位置。"
+ },
+ {
+  "name": "warpage",
+  "trans": [
+   "n. 翘曲"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Excessive warpage can cause poor solder joints after reflow.",
+  "exampleTrans": "翘曲过大可能导致回流焊后焊点不良。"
+ },
+ {
+  "name": "coplanarity",
+  "trans": [
+   "n. 共面性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Poor coplanarity of the leads may result in open joints.",
+  "exampleTrans": "引脚共面性差可能造成虚焊。"
+ },
+ {
+  "name": "polarity",
+  "trans": [
+   "n. 极性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the polarity of the capacitor before soldering.",
+  "exampleTrans": "焊接前先确认电容的极性。"
+ },
+ {
+  "name": "singulation",
+  "trans": [
+   "n. 切割分离；分板"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Singulation separates each board from the panel after assembly.",
+  "exampleTrans": "分板是在组装后把每块板从拼板上分离出来。"
+ },
+ {
+  "name": "aperture",
+  "trans": [
+   "n. 孔径，开口，光圈；钢网开口"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The aperture size controls how much paste is printed.",
+  "exampleTrans": "开孔大小决定锡膏的印刷量。"
+ },
+ {
+  "name": "masking",
+  "trans": [
+   "n. 遮蔽，掩膜保护"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Masking protects the connector during conformal coating.",
+  "exampleTrans": "遮蔽可以在三防涂覆时保护连接器。"
+ },
+ {
+  "name": "Kapton",
+  "trans": [
+   "n. 聚酰亚胺高温胶带"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Use Kapton tape to cover the areas that must stay clean.",
+  "exampleTrans": "用聚酰亚胺胶带盖住必须保持干净的区域。"
+ },
+ {
+  "name": "gasket",
+  "trans": [
+   "n. 密封垫，垫片"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The gasket seals the gap between the cover and the housing.",
+  "exampleTrans": "密封垫封住了盖板和机壳之间的缝隙。"
+ },
+ {
+  "name": "dross",
+  "trans": [
+   "n. 浮渣，锡渣"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Remove the dross from the solder pot every shift.",
+  "exampleTrans": "每班都要清理锡炉里的锡渣。"
+ },
+ {
+  "name": "thermocouple",
+  "trans": [
+   "n. 热电偶（测温元件）"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Attach the thermocouple to the board before running the reflow profile.",
+  "exampleTrans": "跑回流温度曲线之前，先把热电偶贴到板子上。"
+ },
+ {
+  "name": "heatsink",
+  "trans": [
+   "n. 散热片，散热器"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The heatsink is mounted on the chip with a thermal pad.",
+  "exampleTrans": "散热片通过导热垫安装在芯片上。"
+ },
+ {
+  "name": "curing",
+  "trans": [
+   "n. 固化（胶或涂层硬化过程）"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The adhesive needs full curing before the board is handled.",
+  "exampleTrans": "胶水完全固化后才能搬动板子。"
+ },
+ {
+  "name": "viscosity",
+  "trans": [
+   "n. 粘度，黏性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "High viscosity paste may not release cleanly from the stencil.",
+  "exampleTrans": "粘度太高的锡膏可能无法从钢网干净脱模。"
+ },
+ {
+  "name": "desiccant",
+  "trans": [
+   "n. 干燥剂，防潮剂"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Put fresh desiccant in the bag before sealing the moisture-sensitive parts.",
+  "exampleTrans": "密封湿敏元件之前，先在袋子里放新的干燥剂。"
+ },
+ {
+  "name": "quotation",
+  "trans": [
+   "n. 引用，引语；报价，报价单"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We will send the quotation within two working days.",
+  "exampleTrans": "我们将在两个工作日内发送报价。"
+ },
+ {
+  "name": "ramp",
+  "trans": [
+   "n. 斜坡，坡道；升温速率",
+   "v. 逐步增加，爬升"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "A steep ramp may cause component cracking.",
+  "exampleTrans": "升温速率太快可能导致元器件开裂。"
+ },
+ {
+  "name": "contamination",
+  "trans": [
+   "n. 污染，沾污"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Fingerprint contamination can affect coating adhesion.",
+  "exampleTrans": "指纹污染会影响涂覆附着力。"
+ },
+ {
+  "name": "dwell",
+  "trans": [
+   "v. 停留，居住",
+   "n. 恒温时间"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Longer dwell helps the solder wet the pad fully.",
+  "exampleTrans": "更长的停留时间有助于焊锡充分润湿焊盘。"
+ },
+ {
+  "name": "inquiry",
+  "trans": [
+   "n. 询问，调查；询价"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We received an inquiry for a new SMT assembly project.",
+  "exampleTrans": "我们收到一个新 SMT 组装项目的询价。"
+ },
+ {
+  "name": "commitment",
+  "trans": [
+   "n. 承诺，投入，义务；交付承诺"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Our commitment is to ship on the agreed date.",
+  "exampleTrans": "我们的承诺是按约定日期出货。"
+ },
+ {
+  "name": "timeline",
+  "trans": [
+   "n. 时间线，进度安排"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The timeline may shift if the components arrive late.",
+  "exampleTrans": "如果元器件迟到，进度安排可能会推迟。"
+ },
+ {
+  "name": "microscope",
+  "trans": [
+   "n. 显微镜"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the solder joints under the microscope.",
+  "exampleTrans": "在显微镜下检查焊点。"
+ },
+ {
+  "name": "magnification",
+  "trans": [
+   "n. 放大，放大倍率"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Use higher magnification to inspect the fine pins.",
+  "exampleTrans": "用更高的放大倍率检查细引脚。"
+ },
+ {
+  "name": "conveyor",
+  "trans": [
+   "n. 传送带，输送线"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The board moves through the oven on a conveyor.",
+  "exampleTrans": "板子由传送带送进回流炉。"
+ },
+ {
+  "name": "storage",
+  "trans": [
+   "n. 存储，保管"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Keep the boards in dry storage before assembly.",
+  "exampleTrans": "组装前把板子存放在干燥环境中。"
+ },
+ {
+  "name": "humidity",
+  "trans": [
+   "n. 湿度"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "High humidity increases the risk of moisture damage.",
+  "exampleTrans": "湿度高会增加受潮损坏的风险。"
+ },
+ {
+  "name": "clarification",
+  "trans": [
+   "n. 澄清，说明"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please provide clarification on the PCB finish requirement.",
+  "exampleTrans": "请澄清 PCB 表面处理的要求。"
+ },
+ {
+  "name": "shipment",
+  "trans": [
+   "n. 发运，出货；货物"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The shipment will leave the factory tomorrow.",
+  "exampleTrans": "这批货明天从工厂发出。"
+ },
+ {
+  "name": "soak",
+  "trans": [
+   "v. 浸泡，浸湿",
+   "n. 浸泡；恒温区"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The soak zone evens out the board temperature.",
+  "exampleTrans": "恒温区使板子温度均匀。"
+ },
+ {
+  "name": "splice",
+  "trans": [
+   "v./n. 拼接；接料"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Splice the new reel before the feeder runs out.",
+  "exampleTrans": "在飞达用完前先接上新料盘。"
+ },
+ {
+  "name": "reel",
+  "trans": [
+   "n. 卷轴，线盘；料盘",
+   "v. 卷绕，蹒跚"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Each reel is labeled with the part number.",
+  "exampleTrans": "每个料盘都标有料号。"
+ },
+ {
+  "name": "baking",
+  "trans": [
+   "n. 烘焙，烘烤",
+   "adj. 炙热的"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Baking removes moisture from sensitive components.",
+  "exampleTrans": "烘烤可以去除湿敏元器件中的潮气。"
+ },
+ {
+  "name": "handling",
+  "trans": [
+   "n. 处理，搬运"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Careful handling prevents board damage.",
+  "exampleTrans": "小心搬运可以防止板子损坏。"
+ },
+ {
+  "name": "complaint",
+  "trans": [
+   "n. 抱怨，投诉；客诉"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We received a complaint about bridging on the last shipment.",
+  "exampleTrans": "我们收到关于上一批出货桥连的客诉。"
+ },
+ {
+  "name": "requirement",
+  "trans": [
+   "n. 要求，需求"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This requirement must be met for customer approval.",
+  "exampleTrans": "必须满足这项要求才能获得客户批准。"
+ },
+ {
+  "name": "feedback",
+  "trans": [
+   "n. 反馈，意见"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We appreciate your feedback on the trial samples.",
+  "exampleTrans": "感谢您对试产样品的反馈。"
+ },
+ {
+  "name": "labeling",
+  "trans": [
+   "n. 贴标，标签制作"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Correct labeling helps trace each production lot.",
+  "exampleTrans": "正确的贴标有助于追溯每个生产批次。"
+ },
+ {
+  "name": "deadline",
+  "trans": [
+   "n. 截止日期，最后期限"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need the files before the deadline on Friday.",
+  "exampleTrans": "我们需要在周五截止日期前收到文件。"
+ },
+ {
+  "name": "profiling",
+  "trans": [
+   "n. 概述，刻画；炉温曲线测试"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Thermal profiling shows the peak temperature is within the limit.",
+  "exampleTrans": "炉温曲线测试显示峰值温度在限值内。"
+ },
+ {
+  "name": "capacitance",
+  "trans": [
+   "n. 电容量，电容值"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the capacitance value before placement.",
+  "exampleTrans": "贴片前检查电容值。"
+ },
+ {
+  "name": "forecast",
+  "trans": [
+   "n. 预测，预报",
+   "v. 预测，预报"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please share your forecast for next quarter.",
+  "exampleTrans": "请分享下季度的预测。"
+ },
+ {
+  "name": "impedance",
+  "trans": [
+   "n. 阻抗"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Impedance must stay within the design limit.",
+  "exampleTrans": "阻抗必须保持在设计限值内。"
+ },
+ {
+  "name": "milestone",
+  "trans": [
+   "n. 里程碑"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The first milestone is sample approval.",
+  "exampleTrans": "第一个里程碑是样品批准。"
+ },
+ {
+  "name": "acceptance",
+  "trans": [
+   "n. 接受，验收"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Acceptance depends on the inspection result.",
+  "exampleTrans": "验收取决于检验结果。"
+ },
+ {
+  "name": "residue",
+  "trans": [
+   "n. 残留物，残渣"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Flux residue may cause corrosion over time.",
+  "exampleTrans": "助焊剂残留久了可能引起腐蚀。"
+ },
+ {
+  "name": "whisker",
+  "trans": [
+   "n. 胡须，触须；锡须（电子行业指锡层长出的细丝状结晶）"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "A tin whisker can short adjacent pins.",
+  "exampleTrans": "锡须可能使相邻引脚短路。"
+ },
+ {
+  "name": "accuracy",
+  "trans": [
+   "n. 准确度，精度"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Placement accuracy improves with regular calibration.",
+  "exampleTrans": "定期校准能提高贴片精度。"
+ },
+ {
+  "name": "offset",
+  "trans": [
+   "v. 抵消，补偿",
+   "n. 偏移，补偿，抵消"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Correct the offset before the next panel.",
+  "exampleTrans": "下一块板前修正偏移。"
+ },
+ {
+  "name": "discount",
+  "trans": [
+   "n. 折扣",
+   "v. 打折，低估"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We can offer a discount for larger volumes.",
+  "exampleTrans": "量大我们可以给折扣。"
+ },
+ {
+  "name": "capacity",
+  "trans": [
+   "n. 容量，能力；产能"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Line capacity is limited by the oven.",
+  "exampleTrans": "产线产能受回流炉限制。"
+ },
+ {
+  "name": "negotiation",
+  "trans": [
+   "n. 谈判，协商"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Price negotiation will continue next week.",
+  "exampleTrans": "价格谈判下周继续。"
+ },
+ {
+  "name": "substrate",
+  "trans": [
+   "n. 基质；衬底，基板"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The substrate surface must be clean before printing.",
+  "exampleTrans": "印刷前基板表面必须干净。"
+ },
+ {
+  "name": "capability",
+  "trans": [
+   "n. 能力；制程能力"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Process capability shows whether we can meet the tolerance.",
+  "exampleTrans": "制程能力显示我们能否满足公差。"
+ },
+ {
+  "name": "satisfaction",
+  "trans": [
+   "n. 满意，满意度"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Customer satisfaction is our top priority.",
+  "exampleTrans": "客户满意度是我们的首要目标。"
+ },
+ {
+  "name": "waiver",
+  "trans": [
+   "n. 放弃，豁免，豁免单"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "A waiver is needed before shipping with this deviation.",
+  "exampleTrans": "带此偏差出货前需要豁免批准。"
+ },
+ {
+  "name": "proposal",
+  "trans": [
+   "n. 提议，提案；方案"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Our proposal includes a cost reduction plan.",
+  "exampleTrans": "我们的提案包含降本计划。"
+ },
+ {
+  "name": "response",
+  "trans": [
+   "n. 回复，反应，响应"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We will send our response within one day.",
+  "exampleTrans": "我们将在一天内回复。"
+ },
+ {
+  "name": "sensor",
+  "trans": [
+   "n. 传感器"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The sensor detects boards entering the oven.",
+  "exampleTrans": "传感器检测进入回流炉的板子。"
+ },
+ {
+  "name": "repeatability",
+  "trans": [
+   "n. 重复性"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Good repeatability means the process is stable.",
+  "exampleTrans": "重复性好说明制程稳定。"
+ },
+ {
+  "name": "plating",
+  "trans": [
+   "n. 电镀，镀层"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Plating thickness affects solderability.",
+  "exampleTrans": "镀层厚度会影响可焊性。"
+ },
+ {
+  "name": "risk",
+  "trans": [
+   "n. 风险，危险",
+   "v. 冒险，冒……的风险"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The main risk is material shortage.",
+  "exampleTrans": "主要风险是物料短缺。"
+ },
+ {
+  "name": "downtime",
+  "trans": [
+   "n. 休息时间；停机时间"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Downtime increased because of feeder jams.",
+  "exampleTrans": "飞达卡料导致停机时间增加。"
+ },
+ {
+  "name": "variation",
+  "trans": [
+   "n. 变化，变异；波动"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Too much variation leads to unstable yield.",
+  "exampleTrans": "变异过大导致良率不稳定。"
+ },
+ {
+  "name": "etching",
+  "trans": [
+   "n. 蚀刻"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Etching removes unwanted copper from the board.",
+  "exampleTrans": "蚀刻去除板上多余的铜。"
+ },
+ {
+  "name": "invoice",
+  "trans": [
+   "n. 发票，账单"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please issue the invoice after shipment.",
+  "exampleTrans": "出货后请开具发票。"
+ },
+ {
+  "name": "solvent",
+  "trans": [
+   "n. 溶剂"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Clean the stencil with solvent.",
+  "exampleTrans": "用溶剂清洁钢网。"
+ },
+ {
+  "name": "fastener",
+  "trans": [
+   "n. 紧固件"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Choose the right fastener for the cover.",
+  "exampleTrans": "为盖板选合适的紧固件。"
+ },
+ {
+  "name": "agreement",
+  "trans": [
+   "n. 协议，同意"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We reached an agreement on the delivery date.",
+  "exampleTrans": "我们就交付日期达成了协议。"
+ },
+ {
+  "name": "budget",
+  "trans": [
+   "n. 预算"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The budget for new equipment is approved.",
+  "exampleTrans": "新设备预算已批准。"
+ },
+ {
+  "name": "vibration",
+  "trans": [
+   "n. 振动，震动"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Vibration during transport may loosen screws.",
+  "exampleTrans": "运输振动可能使螺丝松动。"
+ },
+ {
+  "name": "extension",
+  "trans": [
+   "n. 延长，延期；分机"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "We need a one-week extension for this order.",
+  "exampleTrans": "这批订单我们需要延期一周。"
+ },
+ {
+  "name": "airflow",
+  "trans": [
+   "n. 气流"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Keep airflow stable inside the oven.",
+  "exampleTrans": "保持炉内气流稳定。"
+ },
+ {
+  "name": "laminate",
+  "trans": [
+   "n. 层压板",
+   "v. 层压"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The laminate thickness affects warpage.",
+  "exampleTrans": "层压板厚度影响翘曲。"
+ },
+ {
+  "name": "rotation",
+  "trans": [
+   "n. 旋转，轮换"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the rotation angle of the chip.",
+  "exampleTrans": "检查芯片的旋转角度。"
+ },
+ {
+  "name": "inductance",
+  "trans": [
+   "n. 电感"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Measure the inductance before assembly.",
+  "exampleTrans": "组装前测量电感。"
+ },
+ {
+  "name": "agenda",
+  "trans": [
+   "n. 议程，议事日程"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Please send the agenda before the meeting.",
+  "exampleTrans": "会议前请发送议程。"
+ },
+ {
+  "name": "scanner",
+  "trans": [
+   "n. 扫描仪"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The scanner reads the barcode automatically.",
+  "exampleTrans": "扫描仪自动读取条形码。"
+ },
+ {
+  "name": "footprint",
+  "trans": [
+   "n. 脚印，足迹；焊盘图形"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Check the footprint before releasing the PCB design.",
+  "exampleTrans": "发布 PCB 设计前检查焊盘图形。"
+ },
+ {
+  "name": "insulation",
+  "trans": [
+   "n. 绝缘，隔离"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Damaged insulation can cause a short circuit.",
+  "exampleTrans": "绝缘破损可能造成短路。"
+ },
+ {
+  "name": "clamp",
+  "trans": [
+   "n. 夹钳",
+   "v. 夹紧"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Clamp the board before routing.",
+  "exampleTrans": "分板前夹紧板子。"
+ },
+ {
+  "name": "claim",
+  "trans": [
+   "n. 索赔",
+   "v. 声称"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The customer filed a claim for the damaged boards.",
+  "exampleTrans": "客户对损坏的板子提出了索赔。"
+ },
+ {
+  "name": "vision",
+  "trans": [
+   "n. 视力，视觉；愿景"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The vision system checks component position.",
+  "exampleTrans": "视觉系统检查元器件位置。"
+ },
+ {
+  "name": "reminder",
+  "trans": [
+   "n. 提醒，提示"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "This is a reminder about tomorrow's audit.",
+  "exampleTrans": "这是关于明天审核的提醒。"
+ },
+ {
+  "name": "contract",
+  "trans": [
+   "n. 合同，契约"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The contract will be signed next week.",
+  "exampleTrans": "合同下周签署。"
+ },
+ {
+  "name": "copper",
+  "trans": [
+   "n. 铜"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Copper thickness is specified in the drawing.",
+  "exampleTrans": "图纸规定了铜厚。"
+ },
+ {
+  "name": "schedule",
+  "trans": [
+   "n. 日程，安排",
+   "v. 排定"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "The schedule may change if material arrives late.",
+  "exampleTrans": "如果物料迟到，日程可能变更。"
+ },
+ {
+  "name": "tray",
+  "trans": [
+   "n. 托盘，盘子"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Put the finished boards on the tray.",
+  "exampleTrans": "把做好的板子放在托盘上。"
+ },
+ {
+  "name": "priority",
+  "trans": [
+   "n. 优先，优先事项"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Quality is our top priority.",
+  "exampleTrans": "质量是我们的首要优先事项。"
+ },
+ {
+  "name": "magazine",
+  "trans": [
+   "n. 杂志；料架"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "example": "Load the boards into the magazine before the oven.",
+  "exampleTrans": "进炉前把板子装进料架。"
+ }
+]

@@ -1,0 +1,53 @@
+name: Keylex
+options:
+  bundleIdPrefix: com.keylex
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+  developmentLanguage: zh-Hans
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+targets:
+  Keylex:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: Keylex
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_NAME: Keylex
+        PRODUCT_BUNDLE_IDENTIFIER: com.keylex.app
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Keylex/Info.plist
+        SWIFT_EMIT_LOC_STRINGS: NO
+        CODE_SIGN_STYLE: Automatic
+        DEAD_CODE_STRIPPING: YES
+
+schemes:
+  Keylex:
+    build:
+      targets:
+        Keylex: all
+    run:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
